@@ -1,0 +1,237 @@
+trial,ts,dur,app,display,present_type,jank_type,on_time_finish,sf_end,sf_present,sf_jank
+calT,70296542510,7696497,8884,8891,On-time Present,None,1,70328731284,On-time Present,None
+calT,70313170787,6299837,8892,8899,Early Present,Prediction Error,1,70339548080,Early Present,Prediction Error
+calT,70329934556,13756183,8900,8907,On-time Present,None,1,70359858143,On-time Present,None
+calT,70346566133,13279230,8908,8915,On-time Present,None,1,70376798884,On-time Present,None
+calT,70363176848,13612715,8916,8923,On-time Present,None,1,70396444106,On-time Present,None
+calT,70380055927,14887393,8924,8931,Early Present,Prediction Error,1,70407786303,Early Present,Prediction Error
+calT,70396445077,14942679,8932,8939,On-time Present,None,1,70427846757,On-time Present,None
+calT,70413183723,4546427,8940,8947,Early Present,Prediction Error,1,70440069951,Early Present,Prediction Error
+calT,70429808769,13956746,8948,8955,On-time Present,None,1,70460385708,On-time Present,None
+calT,70446572725,4884142,8956,8963,On-time Present,None,1,70476876330,On-time Present,None
+calT,70463357078,13225695,8964,8971,On-time Present,None,1,70494095426,On-time Present,None
+calT,70479879695,14212064,8972,8979,On-time Present,None,1,70511899772,On-time Present,None
+calT,70496497713,15406222,8980,8987,On-time Present,None,1,70526905423,On-time Present,None
+calT,70513070201,13261879,8988,8995,On-time Present,None,1,70545057484,On-time Present,None
+calT,70529842965,14958314,8996,9003,On-time Present,None,1,70560844247,On-time Present,None
+calT,70546492287,14348354,9004,9011,On-time Present,None,1,70576943706,On-time Present,None
+calT,70563296761,4785602,9012,9019,Early Present,Prediction Error,1,70592643687,Early Present,Prediction Error
+calT,70579780625,12853558,9020,9027,On-time Present,None,1,70611502757,On-time Present,None
+calT,70596571682,14944480,9028,9035,On-time Present,None,1,70626888554,On-time Present,None
+calT,70613167880,13100841,9036,9043,Early Present,Prediction Error,1,70643116756,Early Present,Prediction Error
+calT,70629864304,13241355,9044,9051,On-time Present,None,1,70661563096,On-time Present,None
+calT,70646510902,15037810,9052,9059,On-time Present,None,1,70677052847,On-time Present,None
+calT,70663148583,13918237,9060,9067,Early Present,Prediction Error,1,70689465919,Early Present,Prediction Error
+calT,70679793515,13232887,9068,9075,On-time Present,None,1,70710558309,On-time Present,None
+calT,70696500474,13937291,9076,9083,Early Present,Prediction Error,1,70723337458,Early Present,Prediction Error
+calT,70713159802,13556417,9084,9091,On-time Present,None,1,70744400224,On-time Present,None
+calT,70729896491,14350199,9092,9099,On-time Present,None,1,70760639946,On-time Present,None
+calT,70746433470,14365718,9100,9107,Early Present,Prediction Error,1,70773272145,Early Present,Prediction Error
+calT,70763114030,12823683,9108,9115,On-time Present,None,1,70793307974,On-time Present,None
+calT,70779856422,13074133,9116,9123,On-time Present,None,1,70811589706,On-time Present,None
+calT,70796493574,14806241,9124,9131,Early Present,Prediction Error,1,70825387661,Early Present,Prediction Error
+calT,70813078239,12305511,9132,9139,Early Present,Prediction Error,1,70842905817,Early Present,Prediction Error
+calT,70829920357,13001913,9140,9147,On-time Present,None,1,70861344451,On-time Present,None
+calT,70846551498,4530309,9148,9155,Early Present,Prediction Error,1,70876085845,Early Present,Prediction Error
+calT,70863056882,17339178,9156,9163,Early Present,Unknown Jank,0,70891790728,Early Present,Prediction Error
+calT,70880614912,14662083,9164,9171,Early Present,Prediction Error,1,70907540976,Early Present,Prediction Error
+calT,70896440498,15080774,9172,9179,On-time Present,None,1,70926809129,On-time Present,None
+calT,70913057399,13488906,9180,9187,On-time Present,None,1,70943954659,On-time Present,None
+calT,70929810054,13896290,9188,9195,On-time Present,None,1,70960701684,On-time Present,None
+calT,70946620721,14076673,9196,9203,On-time Present,None,1,70979642563,On-time Present,None
+calT,70963103442,16535569,9204,9211,Early Present,Unknown Jank,0,70993112656,Early Present,Prediction Error
+calT,70979825132,13300060,9212,9219,On-time Present,None,1,71011624036,On-time Present,None
+calT,70996506492,14783850,9220,9227,Early Present,Prediction Error,1,71025049656,Early Present,Prediction Error
+calT,71013099226,14809450,9228,9235,On-time Present,None,1,71043524460,On-time Present,None
+calT,71029888276,13631765,9236,9243,On-time Present,None,1,71060378151,On-time Present,None
+calT,71046562473,13553231,9244,9251,On-time Present,None,1,71077026310,On-time Present,None
+calT,71063151359,4809409,9252,9259,Early Present,Prediction Error,1,71092812915,Early Present,Prediction Error
+calT,71079813091,4704154,9260,9267,On-time Present,None,1,71111824848,On-time Present,None
+calT,71096527282,15281155,9268,9275,On-time Present,None,1,71128140922,On-time Present,None
+calT,71113110513,4855499,9276,9283,On-time Present,None,1,71143893862,On-time Present,None
+calT,71129877800,13721856,9284,9291,On-time Present,None,1,71161288848,On-time Present,None
+calT,71146502012,14783637,9292,9299,On-time Present,None,1,71176832172,On-time Present,None
+calT,71163160331,13668001,9300,9307,On-time Present,None,1,71194842899,On-time Present,None
+calT,71179807201,14781228,9308,9315,Early Present,Prediction Error,1,71207623578,Early Present,Prediction Error
+calT,71199322466,13030034,9316,9323,On-time Present,None,1,71228286912,On-time Present,None
+calT,71213093974,14848035,9324,9331,Early Present,Prediction Error,1,71239759682,Early Present,Prediction Error
+calT,71229865834,13384087,9332,9339,Early Present,Prediction Error,1,71259641077,Early Present,Prediction Error
+calT,71246510783,12841794,9340,9347,On-time Present,None,1,71278819133,On-time Present,None
+calT,71263265009,15276744,9348,9355,On-time Present,None,1,71294875074,On-time Present,None
+calT,71279758159,15105190,9356,9363,Early Present,Prediction Error,1,71306118772,Early Present,Prediction Error
+calT,71296549499,12649257,9364,9371,Early Present,Prediction Error,1,71325864603,Early Present,Prediction Error
+calT,71313136225,4446616,9372,9379,Early Present,Prediction Error,1,71338685563,Early Present,Prediction Error
+calTV,88963251922,6253949,9779,9786,Late Present,SurfaceFlinger CPU Deadline Missed,1,89003882064,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,88979951918,17045154,9787,9794,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,89025678326,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,88996610854,26883904,9795,9802,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,89049581648,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89016153752,32826602,9803,9817,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,89075956401,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89030650939,34843200,9810,9825,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89100432312,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89052323965,29228056,9818,9833,Late Present,"Buffer Stuffing, SurfaceFlinger Stuffing",1,89114659371,Late Present,SurfaceFlinger Stuffing
+calTV,89077697626,45804049,9826,9848,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89148107408,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89102000369,25619928,9834,9856,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89171570782,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89121001997,42803588,9841,9857,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89194807097,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89148806478,45455690,9849,9865,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89213772694,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89174587970,35719653,9858,9880,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89241874801,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89195423688,39611058,9866,9888,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89268394498,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89220953634,27018942,9873,9896,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89290961873,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89242884962,41437775,9881,9904,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89315877668,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89272267521,24389696,9889,9912,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89340647298,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89291686359,48448174,9897,9913,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89365462322,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89316615019,40051762,9905,9921,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89384700534,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89341186271,43514908,9914,9937,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89417158559,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89365994912,28274231,9922,9945,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89439415741,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89385195693,37730023,9930,9946,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89465495200,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89418879743,37972173,9938,9954,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89490724256,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89441853345,42903651,9947,9969,Late Present,"Prediction Error, App Deadline Missed, Buffer Stuffing",0,89509338793,Early Present,Prediction Error
+calTV,89466140986,29376285,9955,9977,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89538427847,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89491321710,38346056,9962,9985,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89563096946,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89512133702,41402726,9970,9986,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89584119270,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89544143129,39643269,9978,9994,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89606791208,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89563945832,36718113,9987,10009,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89632465240,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89589322036,22549584,9995,10017,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89649536098,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89607602442,41874908,10002,10018,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89675888238,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89633083607,42741191,10010,10033,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89698770814,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89650322834,30852570,10019,10041,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89725571545,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89676636229,38462214,10026,10042,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89747427152,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89700158952,29874379,10034,10050,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89770745870,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89726106850,36230611,10043,10058,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89789737376,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89748146829,44794866,10051,10066,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89819492902,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89781410637,16753135,10059,10074,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89842072683,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89797123792,27455923,10067,10082,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89867531644,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89820134632,37653573,10075,10090,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89892355302,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89842723041,40387032,10083,10098,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89916256235,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89868158892,39084372,10091,10106,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,89938859413,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89893907299,44599185,10099,10114,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,89958432784,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89916941152,47009054,10107,10129,Late Present,"App Deadline Missed, Buffer Stuffing",0,89994675890,On-time Present,None
+calTV,89941535100,27206855,10115,10137,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,90024126856,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89964316725,59651024,10122,10145,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,90048139333,Late Present,SurfaceFlinger CPU Deadline Missed
+calTV,89995428548,33973268,10130,10146,Late Present,Buffer Stuffing,1,90063021693,On-time Present,None
+cal540,106729824000,5508897,10152,10159,On-time Present,None,1,106761556769,On-time Present,None
+cal540,106746487644,19937519,10160,10175,Late Present,App Deadline Missed,0,106794046894,On-time Present,None
+cal540,106763537208,10152898,10168,10183,Late Present,Buffer Stuffing,1,106812377015,On-time Present,None
+cal540,106779895460,20855074,10176,10191,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,106834846476,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106796442760,37900865,10184,10199,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,106854378574,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106814201856,39552407,10192,10207,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,106875383588,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106835560135,33312842,10200,10215,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,106892964252,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106855886563,34525563,10208,10223,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,106916083267,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106876144524,34213395,10216,10238,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,106935993063,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106893647346,27311222,10224,10239,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,106955567984,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106916648229,24215034,10231,10247,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,106976335599,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106936573549,33915758,10240,10255,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,106996395140,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106956164389,26048218,10248,10263,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107017591107,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106976956011,39681489,10256,10271,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107038623883,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,106996974003,41228744,10264,10279,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107059249148,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107018250560,40409540,10272,10294,Late Present,"App Deadline Missed, Buffer Stuffing",0,107078561901,On-time Present,None
+cal540,107040623111,23580818,10280,10302,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107097858350,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107059788566,37604363,10287,10310,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107119154702,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107079151066,33744055,10295,10311,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107139743006,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107099401402,39729081,10303,10326,Late Present,"App Deadline Missed, Buffer Stuffing",0,107161754181,On-time Present,None
+cal540,107119793588,24976537,10312,10334,Late Present,Buffer Stuffing,1,107179176193,On-time Present,None
+cal540,107144010417,27294584,10319,10342,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107198888218,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107162389159,34989030,10327,10343,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107215789439,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107183028358,32326612,10335,10351,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107237825140,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107200876497,36381681,10344,10359,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107257537454,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107219388827,33409947,10352,10367,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107278354999,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107238513928,39111531,10360,10382,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107299541937,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107258292087,24888774,10368,10383,Late Present,Buffer Stuffing,1,107313344518,On-time Present,None
+cal540,107279786418,35323175,10375,10399,Late Present,Buffer Stuffing,1,107345733448,On-time Present,None
+cal540,107300365698,23060649,10384,10407,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107367062872,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107313971571,48904679,10392,10408,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107387530825,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107362141665,24734504,10400,10416,Late Present,"Prediction Error, App Deadline Missed, Buffer Stuffing",0,107408547327,Early Present,Prediction Error
+cal540,107386998308,5932543,10409,10424,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107434451284,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107396469916,19825934,10417,10432,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107451678288,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107413118172,36674463,10425,10440,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107475997576,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107435965660,26067784,10433,10448,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107498721495,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107454365400,36953229,10441,10456,Late Present,"Buffer Stuffing, SurfaceFlinger Stuffing",1,107516910512,Late Present,SurfaceFlinger Stuffing
+cal540,107476670506,39761122,10449,10464,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107538082752,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107500200354,37108775,10457,10472,Late Present,"App Deadline Missed, Buffer Stuffing",0,107562458657,On-time Present,None
+cal540,107536208528,10348281,10465,10480,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107582091289,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107546598242,34741996,10473,10488,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107600905989,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107564695006,35711098,10481,10496,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107623580737,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107584415024,38824182,10489,10511,Late Present,"App Deadline Missed, Buffer Stuffing",0,107644198174,On-time Present,None
+cal540,107604632271,24105355,10497,10519,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107666605751,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107624212268,41107298,10504,10527,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107684447321,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107644800063,28335364,10512,10528,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107705739347,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107668002053,34322308,10520,10543,Late Present,"App Deadline Missed, Buffer Stuffing",0,107730154966,On-time Present,None
+cal540,107693104159,18079633,10529,10551,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107747829751,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107706630242,39094745,10536,10552,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,107769889413,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107732102423,33368209,10544,10560,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,107791126036,Late Present,SurfaceFlinger CPU Deadline Missed
+cal540,107750392416,36983607,10553,10568,Late Present,"App Deadline Missed, Buffer Stuffing",0,107811803647,On-time Present,None
+cold,145223859469,89951405,13847,13885,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,145366743591,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145246678784,389090960,13854,13960,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,145686085474,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145279449832,73045939,13869,13886,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,145388337888,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145362783227,61384080,13877,13903,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,145475307513,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145379449893,78124484,13887,13904,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,145490786644,Late Present,SurfaceFlinger Stuffing
+cold,145479449839,46425724,13905,13928,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,145577824452,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145496116548,66634546,13913,13929,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,145595574796,Late Present,SurfaceFlinger Stuffing
+cold,145596116473,74601277,13930,13961,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,145704074457,Late Present,SurfaceFlinger Stuffing
+cold,145602327039,217988518,13861,13995,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,145902626800,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145689030534,198763357,13945,13996,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,145919450212,Late Present,SurfaceFlinger Stuffing
+cold,145738346160,290500143,13962,14035,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,146096722802,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145905825063,207977775,13977,14059,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,146178166242,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,145974881939,180303390,14004,14060,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,146232885197,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,146103036959,130987326,14019,14076,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,146290865148,Late Present,SurfaceFlinger CPU Deadline Missed
+cold,146193262280,80913233,14045,14091,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,146309411380,Late Present,SurfaceFlinger Stuffing
+warm1,174113152295,51268278,14431,14469,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,174212684242,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174129448728,68755610,14446,14470,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,174230564018,Late Present,SurfaceFlinger Stuffing
+warm1,174130021170,248589560,14439,14527,Dropped Frame,Dropped Frame,0,174443693170,Late Present,SurfaceFlinger Stuffing
+warm1,174229448722,39325731,14471,14494,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,174317510480,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174246115312,59616973,14479,14495,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,174336496490,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174329448723,45412435,14496,14512,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,174426831647,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174362782050,48745918,14504,14527,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,174443693170,Late Present,SurfaceFlinger Stuffing
+warm1,174386251709,131700492,14454,14561,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,174587770709,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174428495584,251118217,14528,14584,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,174772801164,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174429448678,153593890,14535,14562,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,174604167922,Late Present,SurfaceFlinger Stuffing
+warm1,174591111856,177468813,14543,14599,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,174849752835,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174671571075,191207299,14570,14614,Late Present,"App Deadline Missed, Buffer Stuffing",0,174876777834,On-time Present,None
+warm1,174776411488,173463869,14585,14647,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,175003963253,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,174854696223,135485620,14600,14648,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,175019103364,Late Present,SurfaceFlinger Stuffing
+warm1,174881988772,176725691,14615,14686,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,175106201670,Late Present,SurfaceFlinger CPU Deadline Missed
+warm1,175011559363,47347094,14630,14687,Late Present,"Buffer Stuffing, SurfaceFlinger Stuffing",1,175124614686,Late Present,SurfaceFlinger Stuffing
+warm2,190855045793,50815353,15036,15059,Late Present,App Deadline Missed,0,190929258558,On-time Present,None
+warm2,190882388757,246237368,15044,15131,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191190604510,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,190912781376,50974587,15067,15084,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,191015658858,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,190962781377,39564503,15075,15092,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191065355945,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,191012781383,51943949,15085,15093,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,191083982808,Late Present,SurfaceFlinger Stuffing
+warm2,191087254177,199065399,15060,15170,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191382070585,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,191096114710,87032368,15101,15132,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,191206046340,Late Present,SurfaceFlinger Stuffing
+warm2,191205603150,157783218,15116,15171,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,191396839378,Late Present,SurfaceFlinger Stuffing
+warm2,191248293040,226755490,15140,15211,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191572731648,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,191384989711,170433097,15155,15212,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191593088279,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,191406249185,234133254,15179,15250,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191694856510,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,191586077834,95114609,15194,15251,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191748383538,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,191601093362,146570912,15220,15252,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191803264577,Late Present,SurfaceFlinger CPU Deadline Missed
+warm2,191709485065,93248666,15235,15274,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,191824558576,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,207589003348,47631047,15653,15690,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,207687662458,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,207612780736,59018469,15668,15691,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,207706425056,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,207614065370,245673308,15661,15755,Dropped Frame,Dropped Frame,0,207930312985,Late Present,SurfaceFlinger Stuffing
+warm3,207696114055,52173743,15692,15715,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,207800926240,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,207712780713,72672013,15699,15716,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,207817717550,Late Present,SurfaceFlinger Stuffing
+warm3,207812780714,42612989,15717,15740,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,207911994802,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,207846114060,50862848,15725,15755,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,207930312985,Late Present,SurfaceFlinger Stuffing
+warm3,207860384860,148408237,15676,15770,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,208095140696,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,207916638709,167835783,15741,15785,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,208113486145,Late Present,SurfaceFlinger Stuffing
+warm3,207998329130,185146122,15756,15811,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,208244583287,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,208096955123,240469930,15771,15843,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,208426361650,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,208112780698,117257162,15786,15812,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,208299724592,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,208278625584,133090686,15794,15851,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,208443360460,Late Present,SurfaceFlinger Stuffing
+warm3,208338751090,140343594,15827,15875,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,208532662042,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,208437088260,94116816,15844,15883,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,208586064217,Late Present,SurfaceFlinger CPU Deadline Missed
+warm3,208470340829,115038415,15860,15891,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,208604110724,Late Present,SurfaceFlinger Stuffing
+traceOnly,224296532398,11868518,16258,16265,Late Present,SurfaceFlinger CPU Deadline Missed,1,224391298693,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224312780045,33622532,16273,16294,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,224437719956,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224316214066,334966239,16266,16370,Dropped Frame,Dropped Frame,0,224803840466,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224362780006,29340293,16295,16309,Late Present,"App Deadline Missed, SurfaceFlinger Stuffing",0,224448291813,Late Present,SurfaceFlinger Stuffing
+traceOnly,224429446681,19629686,16302,16317,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,224497952116,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224446113390,53222641,16310,16325,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,224544773819,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224512780060,30766307,16326,16340,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,224587675261,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224562780051,24865634,16333,16348,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,224630279474,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224633883940,17296365,16280,16370,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed, Buffer Stuffing",0,224803840466,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224648906043,81193698,16356,16399,Dropped Frame,Dropped Frame,0,224872443973,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224662780002,67319739,16378,16399,Late Present,"SurfaceFlinger CPU Deadline Missed, App Deadline Missed",0,224872443973,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,224666386519,208259471,16371,16414,Late Present,"Prediction Error, App Deadline Missed, Buffer Stuffing",0,224966277977,Late Present,Prediction Error
+traceOnly,224734126055,154070647,16385,16444,Late Present,"Buffer Stuffing, SurfaceFlinger Stuffing",1,224977864268,Late Present,SurfaceFlinger Stuffing
+traceOnly,224881458037,157857877,16400,16459,Late Present,"App Deadline Missed, Buffer Stuffing",0,225060589436,On-time Present,None
+traceOnly,224898051286,163159505,16430,16474,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,225177919325,Late Present,SurfaceFlinger CPU Deadline Missed
+traceOnly,225041055596,134415748,16445,16489,Late Present,"App Deadline Missed, Buffer Stuffing, SurfaceFlinger Stuffing",0,225189929351,Late Present,SurfaceFlinger Stuffing
+traceOnly,225063977469,126685827,16460,16504,Late Present,"SurfaceFlinger CPU Deadline Missed, Buffer Stuffing",1,225238191676,Late Present,SurfaceFlinger CPU Deadline Missed

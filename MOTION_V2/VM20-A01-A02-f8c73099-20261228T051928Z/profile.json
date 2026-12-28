@@ -1,0 +1,14 @@
+{
+ "scene":"REG-06 / A01 to A02", "run":"VM20-A01-A02-f8c73099-20261228T051928Z",
+ "source":"f8c730999f13b91f63f1145df0d9e30e14843ae2",
+ "apk":"REG01-f8c73099-gcp01-03 Debug", "apk_sha256":"8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+ "package":"com.yujian.ai.uiv2","versionCode":6,"versionName":"2.3.3-orb-wake-v1.1-20261103",
+ "readback_equal":true, "signer_sha256":"6746e37d8b37488a6339a7db0fbcab7d6d0de432833f7f1086ab8c2499116f4b",
+ "design_sha256":"e903f89540d409d1f25561e3abca7f07bc6cabd3058db873d44841e1ec530b31",
+ "historical_commit":"8c5d3713f60ddedf1d3cc8eedf2c5a58392fae6e",
+ "host":{"cpu":"Xeon Platinum 8581C","vcpu":12,"ram_GiB":47,"disk_free_GiB":71,"kvm":true},
+ "environment":{"image":"android-36 google_apis x86_64","emulator":"37.3.10.0","adb":"37.0.3","ffmpeg":"6.1.1","trace_processor":"60.0","python":"3.12","numpy":"1.26.4","pillow":"10.2.0","opencv":"4.6.0"},
+ "avd":{"cpu":3,"ram_MiB":4096,"gpu":"swangle","renderer":"ANGLE SwiftShader Subzero GLES 3.1","hz":60,"locale":"zh-CN","scale":1,"motion":[1,1,1],"rotation":0,"ime":false,"origin":[0,0],"dynamic":[720,1600,280],"static":[1179,2616,480],"system_insets_top_bottom_px":[[42,42],[72,72]]},
+ "capture":{"program":"screenrecord","codec":"c2.android.avc.encoder","size":[540,1200],"bitrate":8000000,"seconds":7,"trace_ms":8200,"clock":"Winscope us + FrameTimeline ns + MP4 best_effort_timestamp_time s","variable_pts":true,"masked_px":[44,40],"max_abs_redaction_pts_delta_us":0,"rate_change":false},
+ "calibration":{"first_330ms":16,"max_gap_ms":34.512,"required":[10,50],"scope":"continuous control only"}
+}

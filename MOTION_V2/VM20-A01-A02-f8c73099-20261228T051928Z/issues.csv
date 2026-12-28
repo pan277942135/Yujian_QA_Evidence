@@ -1,0 +1,7 @@
+id,observed,verified,suspected,source_relative_to_com_yujian_ai,frames,recheck,owner
+M1,切换重影与双头像,两路由各自构建表单,跨页交叠使板和文字无法延续,YujianApp.kt L1805/1814/1847/1853-56 + ui/auth/LoginV2Screen.kt L105 + ui/auth/RegisterV2Screen.kt L128 + ui/auth/AuthV2Components.kt L168-175,warm1-3 #6-12,共享宿主下复核单头像和板底及平移,Android UI
+M2,点击后330ms表单未变,无录屏仍有主线程超期,首次注册构建与布局及软件绘制成本待拆分,YujianApp.kt L1847/1853 + ui/auth/RegisterV2Screen.kt L128-211,traceOnly DOWN+42.596ms / warm2 #0-7,复查首个布局及提交并与仅追踪对比,Android 性能
+M3,协议已显而昵称不清,昵称展开无延迟且协议直接入树,具体出现顺序不能判定,ui/auth/RegisterV2Screen.kt L180-211 + ui/auth/AuthV2Components.kt L444 + ui/p1/P1DesignTokens.kt L71,warm2 #7-10,对齐共同起点记录独立透明度及位移,Android UI
+V1,板顶偏低头像偏右主按钮偏高,静帧测量越差,底部内距与内容高度待拆分,ui/auth/AuthV2Components.kt L123-175/249-253 + ui/auth/LoginV2Screen.kt L177 + ui/auth/RegisterV2Screen.kt L228,static A01/A02 + warm2 #6/12,全窗读取元素边界复核两种密度,Android UI
+V2,副标题和入口文字不同,静帧及语义一致,文案版本待对齐,ui/auth/LoginV2Screen.kt L202 + ui/auth/RegisterV2Screen.kt L128-131,static A01/A02 + warm2 #6/12,空态核对设计文案和路由,产品与 Android
+G1,七处基线不可判,现有语义无文字布局基线,缺少只读测量输出,ui/auth/AuthV2Components.kt L178-195/444 + ui/auth/LoginV2Screen.kt L202 + ui/auth/RegisterV2Screen.kt L243,static A01/A02,Debug 导出文字基线及窗口变换,Android 与 QA

@@ -1,0 +1,10 @@
+{
+ "run_id":"VM20-A01-A02-f8c73099-20261228T051928Z","version":"2.0","scenario":"REG-06 A01-A02",
+ "device":"PASS_CONTINUOUS_CONTROL","product":"FAIL","huawei":"HUAWEI_VISUAL_PENDING",
+ "visual_per_size":{"tracked":41,"measured":21,"estimated":13,"missing_text_baselines":7},
+ "legacy_gap_ms":335.578,"legacy_gap_reproduced_in_switch":false,
+ "cold_max_gap_ms":200.645,"worst_warm":"warm2",
+ "warm":{"first_form_change_after_down_ms":[493.922,548.106,522.676],"sf_in_330ms":[4,4,4],"changes_in_330ms":[0,0,0],"actual_samples":[7,7,7],"actual_changes":[4,5,5],"actual_sf":[7,7,7],"max_gap_ms":[168.566,176.666,164.644],"median_gap_max_ms":168.566,"double_portraits":[7,7,7]},
+ "timing":"UNDERSAMPLED","root_cause":"Separate form hosts confirmed. App work exceeds budget without recording. Software renderer and capture cost not isolated.",
+ "next_owner":"Android UI","delivery":"Sanitized evidence. Publication receipt in TRANSFER.json","product_writes":false
+}
