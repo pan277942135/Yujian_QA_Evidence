@@ -1,0 +1,46 @@
+{
+  "run_id": "VM20-A01-A02-f8c73099-20261228T051928Z",
+  "version": "2.0",
+  "scenario": "REG-06 A01-A02",
+  "commit_android": "f8c730999f13b91f63f1145df0d9e30e14843ae2",
+  "device": "PASS_CONTINUOUS_CONTROL",
+  "product": "FAIL",
+  "huawei": "HUAWEI_VISUAL_PENDING",
+  "timing": "UNDERSAMPLED",
+  "release": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/tag/motion-v2-20261228-051928",
+  "tag": "motion-v2-20261228-051928",
+  "report_commit": "9685e4afe416c3c24fa7b9e6abea6f8c3a67f013",
+  "report": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/9685e4afe416c3c24fa7b9e6abea6f8c3a67f013/MOTION_V2/VM20-A01-A02-f8c73099-20261228T051928Z/REPORT.md",
+  "summary": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/9685e4afe416c3c24fa7b9e6abea6f8c3a67f013/MOTION_V2/VM20-A01-A02-f8c73099-20261228T051928Z/SUMMARY.json",
+  "transfer": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/main/MOTION_V2/VM20-A01-A02-f8c73099-20261228T051928Z/TRANSFER.json",
+  "timeline": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/9685e4afe416c3c24fa7b9e6abea6f8c3a67f013/MOTION_V2/VM20-A01-A02-f8c73099-20261228T051928Z/frames.csv",
+  "anchors": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/9685e4afe416c3c24fa7b9e6abea6f8c3a67f013/MOTION_V2/VM20-A01-A02-f8c73099-20261228T051928Z/anchors.csv",
+  "verified_utc": "2026-12-28T05:37:16.225767+00:00",
+  "status": "PUBLISHED_VERIFIED",
+  "assets": [
+    {
+      "name": "SHA256SUMS",
+      "bytes": 185,
+      "url": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/download/motion-v2-20261228-051928/SHA256SUMS",
+      "sha256": "d71f8048f204c4c9ab85a2b66e09dd2c2fbabfafd382d51243d6151e16ca774d",
+      "draft_readback": true,
+      "public_readback": true
+    },
+    {
+      "name": "VM20-A01-A02-f8c73099-20261228T051928Z.zip",
+      "bytes": 23173996,
+      "url": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/download/motion-v2-20261228-051928/VM20-A01-A02-f8c73099-20261228T051928Z.zip",
+      "sha256": "dc3fe1df2aa436b3b16289cf88897fd770929f24e635a6267403dcb5dda79fde",
+      "draft_readback": true,
+      "public_readback": true
+    },
+    {
+      "name": "warm2.mp4",
+      "bytes": 402996,
+      "url": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/download/motion-v2-20261228-051928/warm2.mp4",
+      "sha256": "179f3f5c539ef381bd8f1c8439c4c51f18346c7e013037531a476ae0f0f61379",
+      "draft_readback": true,
+      "public_readback": true
+    }
+  ]
+}
