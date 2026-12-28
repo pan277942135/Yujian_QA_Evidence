@@ -1,0 +1,10 @@
+﻿项目,状态,结果,依据
+来源,PASS,两run与签名、归档匹配,logs/source.md
+样片,SIMULATED,参考脚本通过,logs/source.md
+设备,PASS,独立API36，中文，无恢复,logs/device.md
+隔离,PASS,安装前后与运行采样无出口,logs/device.md
+读回,PASS,c4c778cb0bbec6bab186ca6f06411016c420e4605c2f7a76087fc6978545e40a,logs/device.md
+初态,OBSERVED,启动后空首页及游客入口,screenshots/stable.png
+拦截计数,BLOCKED,未提交,REG08_subchecks.csv
+正文,STATIC_FINDING,正式版本未见,issues.csv
+华为,NOT_RUN,HUAWEI_VISUAL_PENDING,REPORT.md

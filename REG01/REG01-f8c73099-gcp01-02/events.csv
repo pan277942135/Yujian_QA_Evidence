@@ -1,0 +1,61 @@
+﻿UTC,try,event,detail,path,register_calls
+2026-12-28T03:32:47.647Z,t01,shot,before,screenshots/t01_before.png,null
+2026-12-28T03:32:58.566Z,t01,record,start,,null
+2026-12-28T03:32:59.592Z,t01,shot,before,screenshots/t01_before.png,null
+2026-12-28T03:33:00.486Z,t01,tap,608 1310,,null
+2026-12-28T03:33:00.705Z,t01,process,,,null
+2026-12-28T03:33:00.872Z,t01,shot,boot,screenshots/t01_boot.png,null
+2026-12-28T03:33:04.366Z,t01,shot,home,screenshots/t01_home.png,null
+2026-12-28T03:33:07Z,t01,monitor_lost,模拟器段错误，首轮中断,logs/device.md,null
+2026-12-28T03:36:14.913Z,t02,record,start,videos/start.mp4,null
+2026-12-28T03:36:15.940Z,t02,shot,before,screenshots/before.png,null
+2026-12-28T03:36:16.861Z,t02,tap,608 1310,,null
+2026-12-28T03:36:17.255Z,t02,shot,boot,screenshots/boot.png,null
+2026-12-28T03:36:17.319Z,t02,process,,,null
+2026-12-28T03:36:21.409Z,t02,shot,home,screenshots/home.png,null
+2026-12-28T03:36:26.196Z,t02,shot,stable,screenshots/stable.png,null
+2026-12-28T03:36:29.223Z,t02,stop,start,videos/start.mp4,null
+2026-12-28T03:36:38.825Z,t02,record,login,videos/login.mp4,null
+2026-12-28T03:36:39.869Z,t02,tap,646 98,,null
+2026-12-28T03:36:42.205Z,t02,shot,login,screenshots/login.png,null
+2026-12-28T03:36:42.972Z,t02,stop,login,videos/login.mp4,null
+2026-12-28T03:36:51.185Z,t02,record,focus,videos/focus.mp4,null
+2026-12-28T03:36:52.212Z,t02,tap,340 1038,,null
+2026-12-28T03:36:53.300Z,t02,shot,focus,screenshots/focus.png,null
+2026-12-28T03:36:57.523Z,t02,placeholder,x,,null
+2026-12-28T03:36:58.231Z,t02,back,,,null
+2026-12-28T03:36:59.106Z,t02,shot,loginfill,screenshots/loginfill.png,null
+2026-12-28T03:36:59.893Z,t02,stop_requested_already_ended,focus,videos/focus.mp4,null
+2026-12-28T03:37:08.022Z,t02,tap,350 1000,,null
+2026-12-28T03:37:09.139Z,t02,delete,,,null
+2026-12-28T03:37:09.778Z,t02,back,,,null
+2026-12-28T03:37:10.613Z,t02,shot,clean,screenshots/clean.png,null
+2026-12-28T03:37:15.851Z,t02,record,register,videos/register.mp4,null
+2026-12-28T03:37:16.893Z,t02,tap,432 1446,,null
+2026-12-28T03:37:18.947Z,t02,shot,register,screenshots/register.png,null
+2026-12-28T03:37:19.671Z,t02,stop,register,videos/register.mp4,null
+2026-12-28T03:37:26.780Z,t02,record,draft,videos/draft.mp4,null
+2026-12-28T03:37:27.806Z,t02,tap,330 923,,null
+2026-12-28T03:37:28.662Z,t02,placeholder,x,,null
+2026-12-28T03:37:29.394Z,t02,shot,keyboard,screenshots/keyboard.png,null
+2026-12-28T03:37:29.994Z,t02,back,,,null
+2026-12-28T03:37:30.837Z,t02,shot,account,screenshots/account.png,null
+2026-12-28T03:37:36.755Z,t02,tap,340 1155,,null
+2026-12-28T03:37:37.710Z,t02,placeholder,z,,null
+2026-12-28T03:37:38.428Z,t02,shot,nick,screenshots/nick.png,null
+2026-12-28T03:37:39.050Z,t02,back,,,null
+2026-12-28T03:37:39.889Z,t02,shot,filled,screenshots/filled.png,null
+2026-12-28T03:37:40.709Z,t02,stop,draft,videos/draft.mp4,null
+2026-12-28T03:37:46.635Z,t02,record,terms,videos/terms.mp4,null
+2026-12-28T03:37:47.663Z,t02,tap,329 1255,,null
+2026-12-28T03:37:48.702Z,t02,shot,terms,screenshots/terms.png,null
+2026-12-28T03:37:54.760Z,t02,tap,54 88,,null
+2026-12-28T03:37:55.796Z,t02,shot,return1,screenshots/return1.png,null
+2026-12-28T03:37:56.499Z,t02,stop,terms,videos/terms.mp4,null
+2026-12-28T03:38:03.569Z,t02,record,privacy,videos/privacy.mp4,null
+2026-12-28T03:38:04.597Z,t02,tap,483 1255,,null
+2026-12-28T03:38:05.640Z,t02,shot,privacy,screenshots/privacy.png,null
+2026-12-28T03:38:12.553Z,t02,tap,54 88,,null
+2026-12-28T03:38:13.594Z,t02,shot,return2,screenshots/return2.png,null
+2026-12-28T03:38:14.304Z,t02,stop,privacy,videos/privacy.mp4,null
+2026-12-28T03:38:58Z,t02,exit_verified,已退出,logs/device.md,null

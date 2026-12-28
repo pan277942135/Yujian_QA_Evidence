@@ -1,0 +1,42 @@
+﻿frame,anchor,target,tolerance,actual,evidence,pixel,delta,method
+A16,avatar_cx,349,2,356.43,screenshots/stable.png,653,7.43,可见外缘估读，约±2 px，按钮按深色填充
+A16,avatar_cy,72,2,52.4,screenshots/stable.png,96,-19.6,可见外缘估读，约±2 px，按钮按深色填充
+A16,avatar_r,20,2,19.1,screenshots/stable.png,35,-0.9,可见外缘估读，约±2 px，按钮按深色填充
+A01,brand_left,151,2,157.75,screenshots/login.png,289,6.75,可见外缘估读，约±2 px，按钮按深色填充
+A01,brand_top,67,2,43.67,screenshots/login.png,80,-23.33,可见外缘估读，约±2 px，按钮按深色填充
+A01,plate_left,18,2,17.47,screenshots/login.png,32,-0.53,可见外缘估读，约±2 px，按钮按深色填充
+A01,plate_width,357,2,358.07,screenshots/login.png,656,1.07,可见外缘估读，约±2 px，按钮按深色填充
+A01,plate_top,415,2,439.94,screenshots/login.png,806,24.94,可见外缘估读，约±2 px，按钮按深色填充
+A01,plate_bottom,831,2,831.3,screenshots/login.png,1523,0.3,可见外缘估读，约±2 px，按钮按深色填充
+A01,title_baseline,471,3,,screenshots/login.png,,,无排版基线，字墨边界与语义框均不可替代
+A01,subtitle_baseline,502,3,,screenshots/login.png,,,无排版基线，字墨边界与语义框均不可替代
+A01,field_x,40,2,38.75,screenshots/login.png,71,-1.25,可见外缘估读，约±2 px，按钮按深色填充
+A01,field_h,54,2,51.85,screenshots/login.png,95,-2.15,可见外缘估读，约±2 px，按钮按深色填充
+A01,account_top,528,2,540.38,screenshots/login.png,990,12.38,可见外缘估读，约±2 px，按钮按深色填充
+A01,password_top,594,2,603.69,screenshots/login.png,1106,9.69,可见外缘估读，约±2 px，按钮按深色填充
+A01,cta_top,725,2,712.86,screenshots/login.png,1306,-12.14,可见外缘估读，约±2 px，按钮按深色填充
+A01,cta_height,53,2,48.58,screenshots/login.png,89,-4.42,可见外缘估读，约±2 px，按钮按深色填充
+A01,footer_baseline,813,3,,screenshots/login.png,,,无排版基线，字墨边界与语义框均不可替代
+A01,avatar_cx,307,2,323.13,screenshots/login.png,592,16.13,可见外缘估读，约±2 px，按钮按深色填充
+A01,avatar_cy,415,2,439.94,screenshots/login.png,806,24.94,可见外缘估读，约±2 px，按钮按深色填充
+A01,avatar_r,38,2,36.02,screenshots/login.png,66,-1.98,可见外缘估读，约±2 px，按钮按深色填充
+A02,brand_left,151,2,157.75,screenshots/register.png,289,6.75,可见外缘估读，约±2 px，按钮按深色填充
+A02,brand_top,67,2,43.67,screenshots/register.png,80,-23.33,可见外缘估读，约±2 px，按钮按深色填充
+A02,plate_left,18,2,17.47,screenshots/register.png,32,-0.53,可见外缘估读，约±2 px，按钮按深色填充
+A02,plate_width,357,2,358.07,screenshots/register.png,656,1.07,可见外缘估读，约±2 px，按钮按深色填充
+A02,plate_top,347,2,377.17,screenshots/register.png,691,30.17,可见外缘估读，约±2 px，按钮按深色填充
+A02,plate_bottom,831,2,831.3,screenshots/register.png,1523,0.3,可见外缘估读，约±2 px，按钮按深色填充
+A02,title_baseline,403,3,,screenshots/register.png,,,无排版基线，字墨边界与语义框均不可替代
+A02,subtitle_baseline,434,3,,screenshots/register.png,,,无排版基线，字墨边界与语义框均不可替代
+A02,field_x,40,2,38.75,screenshots/register.png,71,-1.25,可见外缘估读，约±2 px，按钮按深色填充
+A02,field_h,54,2,51.85,screenshots/register.png,95,-2.15,可见外缘估读，约±2 px，按钮按深色填充
+A02,account_top,460,2,477.6,screenshots/register.png,875,17.6,可见外缘估读，约±2 px，按钮按深色填充
+A02,password_top,526,2,540.92,screenshots/register.png,991,14.92,可见外缘估读，约±2 px，按钮按深色填充
+A02,cta_top,722,2,712.86,screenshots/register.png,1306,-9.14,可见外缘估读，约±2 px，按钮按深色填充
+A02,cta_height,53,2,48.58,screenshots/register.png,89,-4.42,可见外缘估读，约±2 px，按钮按深色填充
+A02,footer_baseline,810,3,,screenshots/register.png,,,无排版基线，字墨边界与语义框均不可替代
+A02,nick_top,592,2,604.24,screenshots/register.png,1107,12.24,可见外缘估读，约±2 px，按钮按深色填充
+A02,agreement_baseline,678.7,3,,screenshots/register.png,,,无排版基线，字墨边界与语义框均不可替代
+A02,avatar_cx,307,2,323.13,screenshots/register.png,592,16.13,可见外缘估读，约±2 px，按钮按深色填充
+A02,avatar_cy,347,2,377.17,screenshots/register.png,691,30.17,可见外缘估读，约±2 px，按钮按深色填充
+A02,avatar_r,38,2,36.02,screenshots/register.png,66,-1.98,可见外缘估读，约±2 px，按钮按深色填充

@@ -1,0 +1,90 @@
+﻿path,bytes,sha256,distribution,time_reference
+ASSETS.md,1743,6fe66590f2495130b50d28fbd34faaff1aea7bf7638fb3563860b3cf67f66aaf,Git + ZIP,events.csv / 2026-12-28 UTC
+BRIEF.md,996,45896d4df9080d99b5cc5783d65c8e66e0ca69362a304235274bef82f4ac29df,Git + ZIP,events.csv / 2026-12-28 UTC
+REG01.csv,8577,3c5369b6633814f4a1e2d8c51efba6896fa5f0c03cc567ba1718bbdde02e4586,Git + ZIP,events.csv / 2026-12-28 UTC
+REG08_subchecks.csv,904,2ba5d7ec5b3d14f42dbdd345c233575cb9d6f3e12acb29a2434b1bb7a0d1bc2d,Git + ZIP,events.csv / 2026-12-28 UTC
+REPORT.md,5781,3ef3997b530cc31aa03d049a1a1bba41831da35b60075548704ad1f591f91b0d,Git + ZIP,events.csv / 2026-12-28 UTC
+REPORT.pdf,2586711,1ea1660a08a86a9a7b14f9146cccfcd91e0d7baba5dd47693aaf9918bc0c56f0,Git + ZIP,events.csv / 2026-12-28 UTC
+SUMMARY.json,2337,c2e1ca57ce4f71030980b365fe2167edfad3352ee38f2ac434f55ad25538f0ff,Git + ZIP,events.csv / 2026-12-28 UTC
+comparison/Anchors.csv,4779,cfe283048347089ed14168c804ae9207a2ee892e927835c3130db8e16df9aec2,Git + ZIP,events.csv / 2026-12-28 UTC
+comparison/filled.jpg,137534,697e310429bc24d18c7824dc5fa6d2be7b568b866a47a03e6cfb7fe9436b16f3,Git + ZIP,events.csv / 2026-12-28 UTC
+comparison/login.jpg,126936,9c04d866527cb902d6e5118833a602b15334ebe997284288dae97bc6f7b6798a,Git + ZIP,events.csv / 2026-12-28 UTC
+comparison/loginfill.jpg,132499,86fe5ff4ddd9f26c29a5bf427f342c1c8b8a4245c408595acb8381491e2af45c,Git + ZIP,events.csv / 2026-12-28 UTC
+comparison/motion.md,1651,70823d4d7eb018fc5bfdde4a86ebbfa95cc3f4718893a967bc1b1c0ae1206128,Git + ZIP,events.csv / 2026-12-28 UTC
+comparison/register.jpg,131804,2710b62e6a0b49e2ec3c5ae27c44696266710fe04ddf4533649a76f0037fc29b,Git + ZIP,events.csv / 2026-12-28 UTC
+comparison/stable.jpg,142139,ade3649a56a213387ab0585cd9b5d134d126500586a861e16fbc7042dc1d13ea,Git + ZIP,events.csv / 2026-12-28 UTC
+events.csv,3708,dc9088ab74cd74892e65131223bdf7155bf46982309a8486b47c7ed2f4d4138e,Git + ZIP,events.csv / 2026-12-28 UTC
+issues.csv,1742,24d8a1bfe677de0fc89349b1fe5acec3eb4e20571f6620cdad27e64496e0b954,Git + ZIP,events.csv / 2026-12-28 UTC
+keyframes/login-015.jpg,79882,79071627b8269b5f58d9b3a626f69cba28bf9c95266240129d5fcbb0c6981d2f,Git + ZIP,keyframes/timeline.csv
+keyframes/login-016.jpg,79906,4b7d09d6c42a586c26f50268e3ecadeae0f9d5a28b7729a250f1c8863d819494,Git + ZIP,keyframes/timeline.csv
+keyframes/login-018.jpg,79946,46fd7d6d384658ca280826ea814d68fa927e9529a2bcb52d1c3b84b124fc836a,Git + ZIP,keyframes/timeline.csv
+keyframes/login-019.jpg,79908,01176f9ccff64f563abf9ad585863d6988b51a5f052876ec131d155035e0986b,Git + ZIP,keyframes/timeline.csv
+keyframes/login-021.jpg,80003,5c965a8feab9705abb6f4edf5c2ebdc1016d6da0d4373e25fa61be407aa55805,Git + ZIP,keyframes/timeline.csv
+keyframes/login-023.jpg,80634,6f6bd3be2e8d8e981a396d5733fb42eab3168329cabf7ca3d523d0cca8b28d99,Git + ZIP,keyframes/timeline.csv
+keyframes/login-025.jpg,80666,526967228e74b2b07f532016de5636103df052ab2c957d6165ec7bec856dd3e1,Git + ZIP,keyframes/timeline.csv
+keyframes/login-026.jpg,57717,587655e77828dfdf37822ee553dad2d0a1f6228b7723a9522a44fc0a6eba2432,Git + ZIP,keyframes/timeline.csv
+keyframes/login-027.jpg,58243,95ac6bc0ee9481298e8595d7298c2a4677da522a725248bd8a6677bb0bb87251,Git + ZIP,keyframes/timeline.csv
+keyframes/login-031.jpg,60504,59b7de196c25274540a7ce14df37fff2958e5fabac21b65f9dbffa98c623a26b,Git + ZIP,keyframes/timeline.csv
+keyframes/privacy-000.jpg,60208,97f043398a7f303d0a7f13c1a3707985dc178aefa9cbabf2ac6291039338e799,Git + ZIP,keyframes/timeline.csv
+keyframes/privacy-001.jpg,52453,f68e179bdae18c8dd1d60aabc97ad364bb3cc2f606362989303044f56802c314,Git + ZIP,keyframes/timeline.csv
+keyframes/privacy-005.jpg,53233,d385dda0f0b599d721341c932832609d64e2cc838d46ecf7ee1a4840d20e7b33,Git + ZIP,keyframes/timeline.csv
+keyframes/privacy-012.jpg,59150,2689fefa3abaefb4a4c70ff209a3435837b3fbf629fc7f358611a97c1b54f5a9,Git + ZIP,keyframes/timeline.csv
+keyframes/register-002.jpg,62605,0c37ec505fd799768103da23e5d400d3403612d102c4e517ac4966d476bffb76,Git + ZIP,keyframes/timeline.csv
+keyframes/register-003.jpg,62631,f697d2be6fd9b65045131ef1cdb7087be706e11cb17bda81069f9b87a870c38a,Git + ZIP,keyframes/timeline.csv
+keyframes/register-005.jpg,63719,8675ee996f01d687097dc82b570b3021bcef52efd215d8857192f10d8c2005d7,Git + ZIP,keyframes/timeline.csv
+keyframes/register-006.jpg,63892,145bd29de67100613fa83b71c86a8b3e8dd660ecf030ba1495044a98c0b89852,Git + ZIP,keyframes/timeline.csv
+keyframes/register-008.jpg,65587,3b3fa76a48ddb5adf8c6d1ef32d3dcc46bd656be4204fe58ea48ef4e75e35b7a,Git + ZIP,keyframes/timeline.csv
+keyframes/register-009.jpg,65554,f5d6e56ba127cbec234595c4e29eadde2b1a7eb043abc16089749a5e70d157a2,Git + ZIP,keyframes/timeline.csv
+keyframes/register-010.jpg,57541,1a8162b7044915d10e84338f4117fb0fee5b8c9aeaa15763036143125d6ed2e8,Git + ZIP,keyframes/timeline.csv
+keyframes/register-011.jpg,56301,eec7ea46c6ae5ceee45b82375c935661a2b59e5b52154e5921b355c3d53c286b,Git + ZIP,keyframes/timeline.csv
+keyframes/register-016.jpg,59456,62668022b81038e793f94a1851387fd75ebf782ce8f18d5370f4f67153b487d1,Git + ZIP,keyframes/timeline.csv
+keyframes/start-018.jpg,42604,c4481b5b524144ebf57a64abb58b2cf529896548f4eee109156b2ddb97d37ab6,Git + ZIP,keyframes/timeline.csv
+keyframes/start-019.jpg,27001,cf1f210b91e76da58dc1671a6d4557f478fedbe3e10e0e92960ba5230a95f8ba,Git + ZIP,keyframes/timeline.csv
+keyframes/start-024.jpg,19167,fb6fa4d989d3b9567c5cf35a6f7c261eae4f28fea25ca3d35da9e3b42c9ae0fa,Git + ZIP,keyframes/timeline.csv
+keyframes/start-036.jpg,15265,ee4e8fc63f3491d9c1b0f927e3d0e98a8d75856f6b897c04c3236731f70792e2,Git + ZIP,keyframes/timeline.csv
+keyframes/start-038.jpg,12202,2d2d999b197678a2b747562e60a235989588114eba6da8e2df9adb6f4eca7c84,Git + ZIP,keyframes/timeline.csv
+keyframes/start-046.jpg,15709,b2dfc612ca873dcde156f0cdf6733a8c23954bdea79cc1f7adcfa6b02f49d65e,Git + ZIP,keyframes/timeline.csv
+keyframes/start-047.jpg,78315,1be4d1d5c93489c00a058d8c235694ad7457775acadba4d52e33446cb88a91d3,Git + ZIP,keyframes/timeline.csv
+keyframes/start-124.jpg,80368,59430ddc11bb19de54b82f50a1bb9cb52a17c41b324ab5f2ec9ed2e76a8da4d0,Git + ZIP,keyframes/timeline.csv
+keyframes/terms-000.jpg,61124,5fbcc8b6b851eb1d7d1edf929dec74cebcb20c7bb307f75fd03fe8ba7e1d2783,Git + ZIP,keyframes/timeline.csv
+keyframes/terms-003.jpg,47583,d7ec8d47a3ede43fa11ba3f58869dc8ca9086472a6d77b484a63403c5f47e300,Git + ZIP,keyframes/timeline.csv
+keyframes/terms-008.jpg,49556,43aa1ecdd8fa0c714afa7c19a8fa9655eb55f46a7259c27c88b923f9c5444937,Git + ZIP,keyframes/timeline.csv
+keyframes/terms-015.jpg,62192,a2db3e58295d52bca9e4856a16f86741b3421e70b1223cf76f7c7dfafb3caa03,Git + ZIP,keyframes/timeline.csv
+keyframes/timeline.csv,3195,2d5b01685eb36b336a9ea5a08c98c94a10ef999a08bdacda1366e03bea2f1764,Git + ZIP,keyframes/timeline.csv
+logs/device.md,3172,5045307a21fe17a3f309196ebb46e9d72402c41222653e1b7714acaefeb22fa3,Git + ZIP,events.csv / 2026-12-28 UTC
+logs/source.md,1640,6bf1de8e288c81ba1e1cafffa21ebd579ef51e9a76730fbfbe239d5b5735dfb6,Git + ZIP,events.csv / 2026-12-28 UTC
+precheck.csv,589,cc45c1d91a93f12497fa24aabba1bb57409de94ff5d042502481d9a92e7ba757,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/account.png,679832,55291f9d40cb0ff027479c5dd2971bf5473ee165afe2bf80f058e1e0f4049a77,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/before.png,658615,74934a4cb0c7a6d902a984d7709dbd2719afea8542cce36507af82b65b18b9e1,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/boot.png,660372,33bb2ca709d3998413418e0642eb052e1aa5e62a873f0ee06bedf7f99b80b0f9,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/clean.png,761896,fabb7edaa4aa3d0733e8ad85c736336783d4d9629170be245e48d3fe215a8080,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/filled.png,678840,1a1130139aaad128c9dccd74c22334047e96a7b8b18e3b3552c6ef1c76ac6f8c,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/focus.png,401391,c32e63aa4b470717a192b92229e4e36d16df473e05556651a4b2d060541591c8,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/home.png,1231505,e754dc9b42b70d8b8086b81da3c7f9193adbacb7552e406c5d99ff35eab93a8e,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/keyboard.png,388865,e464c72b8e1ec5ac81452aa96001264997478eea1db878b098bd1047830175e2,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/login.png,766565,4df6b09da83ce4adcb67ac68553eed65d8f5f62e5938cee4ebb4690bc4adf351,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/loginfill.png,759743,1feac4e4b515d791821f6de894c027b9a0a11f3933f362edeed1800cf18f436b,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/nick.png,387814,bd7314a3181cec6ff4baa81056b7a0fb7f32cac8e916261ce64f3b2ad8ead7d2,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/privacy.png,646688,4a94d4ca60479263d33546a19690920d617b4328e24741e871b16df263607e03,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/register.png,693593,71840e700d830ff0c5c29d00c478c909be77466a49edfc4c21e0cee13aefec9f,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/return1.png,676868,e00c33b114b4c38d65dee3aaa1f91b65f97348d27d2832d55be08c02834f79ac,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/return2.png,676868,e00c33b114b4c38d65dee3aaa1f91b65f97348d27d2832d55be08c02834f79ac,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/stable.png,1230948,923306bead034a009aef62c6e260c9edc4f2101a89d6cc10784911543b1cbea9,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/t01_before.png,658489,fcc8979510ad62b89ef8534f57fd0f14ac1d434708d874b8c273d60d7498fe8a,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/t01_boot.png,660215,dd61875c68f4e717c65dfcdf113b2c17a63c1ea5067fe1530a80c03f4f78812d,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/t01_home.png,72040,4c7f5894510d0534ebd5f80ac587b1edc5f3ad11345a5a93a8d3c8d677284d3a,Git + ZIP,events.csv / 2026-12-28 UTC
+screenshots/terms.png,630211,b90c8da5a40b2e15c322b66f11c96d0588b3fe04703e89a979b41acaaae4b5e0,Git + ZIP,events.csv / 2026-12-28 UTC
+videos/draft.mp4,952292,03a673fbf7af221cf8592ef2e1a2927bd8c4a9160f841c9a76d3569a87c62cd1,Release + ZIP,events.csv / 2026-12-28 UTC
+videos/draft.pts,799,ca433b3655bc971980ce8274d1571a95a77c196680450a191fd35fd51d123722,Git + ZIP,events.csv / 2026-12-28 UTC
+videos/focus.mp4,397443,665fde5eaa5a7ab8b9928099ddc4796c0779a039f97ea34f90ac0dedaa827ef9,Release + ZIP,events.csv / 2026-12-28 UTC
+videos/focus.pts,297,ae6753970f0393ba7194c080e8a2d4078e6ffedba1fc7fbd0eebda288bb8a76b,Git + ZIP,events.csv / 2026-12-28 UTC
+videos/login.mp4,805017,81b0bb3e6f4508630cb258aa78af74b99b540b56566285795d5ab506ed25542d,Release + ZIP,events.csv / 2026-12-28 UTC
+videos/login.pts,288,3ecc74ee29000c952fbfed2e66c419a52470d0071aab125c301b60e94b317f5f,Git + ZIP,events.csv / 2026-12-28 UTC
+videos/privacy.mp4,530721,b5a55b897ad5310df983d95316c76a7320c6cd587dea69fc05e717295a7a1ef0,Release + ZIP,events.csv / 2026-12-28 UTC
+videos/privacy.pts,117,78ddcfc947ecd3a5f80daccbd6f4c0dd3268f418e9ab1571bf416343f8889d03,Git + ZIP,events.csv / 2026-12-28 UTC
+videos/register.mp4,501789,701f2c9134e7a3458035310c94a047ac9b2a961de4c2f4cb0a01c0a716d57ed6,Release + ZIP,events.csv / 2026-12-28 UTC
+videos/register.pts,153,62df7655a81ce8a15ed94ac38c101c8b4d038cac8d45c4d7ea6b32ff03dd67e3,Git + ZIP,events.csv / 2026-12-28 UTC
+videos/start.mp4,1913451,b4dbfd25da51bd5b9bdc5252369a748bd84523632805928fd0ab512b1349694a,Release + ZIP,events.csv / 2026-12-28 UTC
+videos/start.pts,1156,96f4fc5a62419e5ec867c7f4300879b79e9e2218a830faf898625f9e5d5018ed,Git + ZIP,events.csv / 2026-12-28 UTC
+videos/terms.mp4,574336,7dd1f86ddc8ae0c72b9ab9c77095808a114d3d955e9b5964c4bfb84242db92d5,Release + ZIP,events.csv / 2026-12-28 UTC
+videos/terms.pts,144,a322c90a7fa515d1f6b726973211bac0f99ea1e1d33338feefb93792371db5fd,Git + ZIP,events.csv / 2026-12-28 UTC

@@ -1,0 +1,70 @@
+{
+  "run_id": "REG01-f8c73099-gcp01-02",
+  "previous_run_id": "REG01-f8c73099-gcp01-01",
+  "revision": "R1.3",
+  "status": "PARTIAL_WITH_FAILURE",
+  "environment": "GCP Android emulator API36 x86_64 zh-CN 720x1600 280dpi",
+  "device_code": "gcp01",
+  "start_utc": "2026-12-28T03:30:03Z",
+  "device_end_utc": "2026-12-28T03:38:58Z",
+  "frozen_sha": "f8c730999f13b91f63f1145df0d9e30e14843ae2",
+  "actual_main": "8456b9f78258fabe228071e7a4e880903a415f6b",
+  "product_source": "b00587b7a9498210817db56b901daa16ca43a47b",
+  "apk_sha256": "c4c778cb0bbec6bab186ca6f06411016c420e4605c2f7a76087fc6978545e40a",
+  "launch_attempted": true,
+  "process_seen": true,
+  "foreground_seen": true,
+  "first_frame_seen": true,
+  "home_interactive": true,
+  "actual_screen": "A02 after privacy return",
+  "launch_method": "NexusLauncher icon single tap",
+  "isolation": "airplane, wifi/data off, no active default network, no usable routes, reverse empty",
+  "register_calls": null,
+  "attempts": [
+    {
+      "id": "t01",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": null,
+      "actual_screen": "loading home controls",
+      "end": "emulator SIGSEGV",
+      "evidence": "screenshots/t01_home.png"
+    },
+    {
+      "id": "t02",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": true,
+      "activity_launch_ms": 2983,
+      "first_interactive_ms": null,
+      "interactive_confirmed_by": "2026-12-28T03:36:42.205Z",
+      "evidence": "videos/start.mp4",
+      "end": "shutdown verified"
+    }
+  ],
+  "counts": {
+    "PASS": 3,
+    "PENDING_DECISION": 1,
+    "OBSERVED": 4,
+    "FAIL": 1,
+    "BLOCKED": 1,
+    "STATIC_FINDING": 1,
+    "NOT_RUN": 13
+  },
+  "farthest": "REG-08 privacy return to A02, REG-09 documents observed",
+  "first_blocker": "t01 emulator SIGSEGV recovered",
+  "first_unresolved": "REG-04 transition sampling gap",
+  "blocked_subcheck": "REG-08 submit hint, no interceptor/counter",
+  "evidence": [
+    "logs/device.md",
+    "events.csv",
+    "screenshots/stable.png",
+    "screenshots/return2.png",
+    "REG08_subchecks.csv"
+  ],
+  "untested": "REG-10..22 NOT_RUN, HUAWEI_VISUAL_PENDING, submit hint, real password, backend"
+}

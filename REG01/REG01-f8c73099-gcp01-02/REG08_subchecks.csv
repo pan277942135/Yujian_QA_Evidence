@@ -1,0 +1,11 @@
+﻿子项,状态,实测,证据,UTC,调用数
+默认,PASS,未勾选,screenshots/register.png,03:37:18,null
+用户协议打开,PASS,标题与摘要相符,screenshots/terms.png,03:37:48,null
+用户协议返回,PASS,左上返回同页,screenshots/return1.png,03:37:55,null
+第一次草稿,PASS,账号与昵称保留，位置不变,screenshots/return1.png,03:37:55,null
+第一次勾选状态,PASS,未勾选,screenshots/return1.png,03:37:55,null
+隐私政策打开,PASS,标题与权限说明相符,screenshots/privacy.png,03:38:05,null
+隐私政策返回,PASS,左上返回同页,screenshots/return2.png,03:38:13,null
+第二次草稿,PASS,两项保留，密码始终空，位置不变,screenshots/return2.png,03:38:13,null
+第二次勾选状态,PASS,未勾选,screenshots/return2.png,03:38:13,null
+未选点击提示,BLOCKED,没有经核验的拦截与计数。未提交,logs/device.md,03:38:17,null
