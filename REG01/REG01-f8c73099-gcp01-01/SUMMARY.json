@@ -1,0 +1,25 @@
+{
+  "run_id": "REG01-f8c73099-gcp01-01",
+  "time_utc": "2026-12-28 03:11–03:14 UTC",
+  "frozen_sha": "f8c730999f13b91f63f1145df0d9e30e14843ae2",
+  "main": "8456b9f78258fabe228071e7a4e880903a415f6b",
+  "apk_sha256": "c4c778cb0bbec6bab186ca6f06411016c420e4605c2f7a76087fc6978545e40a",
+  "device": "gcp01",
+  "status": "BLOCKED",
+  "farthest": "REG-00",
+  "first_blocker": "冻结分支准入被拒，未登记相应任务。专用空白设备及账号服务隔离也未获证实。",
+  "counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "STATIC_FINDING": 1,
+    "BLOCKED": 3,
+    "NOT_REACHED": 6,
+    "NOT_RUN": 13,
+    "PENDING_DECISION": 0,
+    "SIMULATED": 0,
+    "OBSERVED": 1
+  },
+  "evidence": "evidence.csv",
+  "huawei": "HUAWEI_VISUAL_PENDING",
+  "client_calls": null
+}

@@ -1,0 +1,6 @@
+﻿批次,设备代号,检查点,事件,来源,文件相对路径,起始毫秒,结束毫秒,SHA256,脱敏确认,证明范围或限制
+REG01-f8c73099-gcp01-01,gcp01,REG-00,2026-12-28 03:11–03:14 UTC,只读审查,logs/checks.md,,,c77c08309afb3033e6df5ee5eb2d2d35158ade5677feb7e90a4fe59fe9a9fa48,已复核,构建与准入、模拟脚本
+REG01-f8c73099-gcp01-01,gcp01,REG01,2026-12-28 03:11–03:14 UTC,只读审查,logs/findings.md,,,03e2bd067cb47b8f4111461e14bb9b3d409b5d020ccfdbf2f6042d800664dc29,已复核,源码定位与历史观察
+REG01-f8c73099-gcp01-01,gcp01,REG01,2026-12-28 03:11–03:14 UTC,只读审查,comparison/states.md,,,3f852b19aed2d7c861d3f9eaf8bc266220acfdc77f06a6368e5cab7e34a55243,已复核,状态和缺项
+REG01-f8c73099-gcp01-01,gcp01,REG01,2026-12-28 03:11–03:14 UTC,只读审查,comparison/Anchors.csv,,,9cfd9a6ca2e22de2361bfb402aa4f5dc811fdfd3429a72765e39503f620f2c56,已复核,设计目标，无实测
+REG01-f8c73099-gcp01-01,gcp01,REG01,2026-12-28 03:11–03:14 UTC,只读审查,events.csv,,,8c6b49c34de323d2b0ec60af0e2be36b958c4689891ac5aec6dffced2e0fa66e,已复核,计划顺序，无运行计数
