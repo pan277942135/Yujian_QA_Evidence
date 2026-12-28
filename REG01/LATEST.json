@@ -1,0 +1,20 @@
+{
+  "schema": "REG01/1.2",
+  "suite": "REG01",
+  "run_id": "REG01-f8c73099-gcp01-01",
+  "status": "BLOCKED",
+  "delivery": "VERIFIED_BLOCKER_REPORT",
+  "report_commit": "0c8acffa3b178e22b0c3fabf9fe19ed7d497759a",
+  "report": "REG01/REG01-f8c73099-gcp01-01/REPORT.md",
+  "summary": "REG01/REG01-f8c73099-gcp01-01/SUMMARY.json",
+  "evidence": "REG01/REG01-f8c73099-gcp01-01/evidence.csv",
+  "release": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/tag/reg01-20261228-gcp01-01",
+  "transfer": "REG01/REG01-f8c73099-gcp01-01/TRANSFER.json",
+  "pdf": "REG01/REG01-f8c73099-gcp01-01/REPORT.pdf",
+  "zip": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/download/reg01-20261228-gcp01-01/Yujian_QA_REG01_REG01-f8c73099-gcp01-01_Evidence.zip",
+  "sha256": "1e808b7a8f6cde082181c1ed33839fa7e65157f523119339e45ac79727f5a567",
+  "checksums": "REG01/REG01-f8c73099-gcp01-01/SHA256SUMS",
+  "zip_checksums": "REG01/REG01-f8c73099-gcp01-01/ZIP_SHA256SUMS",
+  "time": "2026-12-28T03:16:51.522717+00:00",
+  "untested": "REG-01..08 device, REG-09 runtime, REG-10..22 NOT_RUN, REG-23 live observation, Huawei"
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "REG01-f8c73099-gcp01-01",
+  "environment": "GCP",
+  "measurement": "single new ZIP, gh wall time, no cache",
+  "file": "Yujian_QA_REG01_REG01-f8c73099-gcp01-01_Evidence.zip",
+  "bytes": 68221,
+  "upload_seconds": 1.2112475019998783,
+  "MiB_s": 0.053713725256093296,
+  "Mbps": 0.4505833853930663,
+  "total_effective_MiB_s": 0.053713725256093296,
+  "total_effective_Mbps": 0.4505833853930663,
+  "retries": 0,
+  "download_seconds": 0.7943998590003503,
+  "public_download_seconds": 0.275641,
+  "sha256": "1e808b7a8f6cde082181c1ed33839fa7e65157f523119339e45ac79727f5a567",
+  "verification": "MATCH: GitHub digest, draft download and public download SHA256 + cmp",
+  "url": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/download/reg01-20261228-gcp01-01/Yujian_QA_REG01_REG01-f8c73099-gcp01-01_Evidence.zip",
+  "large_file_throughput": null,
+  "network_variability": null
+}
