@@ -1,0 +1,87 @@
+﻿track,state,field_lengths_or_assertion,consent_semantics,source
+compat,checked,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+compat,filled,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,unchecked,Android AccessibilityNodeInfo
+compat,foreground,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+compat,home,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+compat,login,欢迎回来 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+compat,privacy,法务复核中,,Android AccessibilityNodeInfo
+compat,privacyback,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,unchecked,Android AccessibilityNodeInfo
+compat,profile,我的设置 / 已登录 · 尚未核对云端记录,,Android AccessibilityNodeInfo
+compat,register,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+compat,rehome,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+compat,reloaded,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+compat,reprofile,我的设置 / 已登录 · 尚未核对云端记录,,Android AccessibilityNodeInfo
+compat,settled,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+compat,submitbusy,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+compat,submitresult,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+compat,terms,拍照识鱼 / 法务复核中,,Android AccessibilityNodeInfo
+compat,termsback,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,unchecked,Android AccessibilityNodeInfo
+direct,checked,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+direct,filled,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,unchecked,Android AccessibilityNodeInfo
+direct,home,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+direct,login,欢迎回来 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+direct,privacy,法务复核中,,Android AccessibilityNodeInfo
+direct,privacyback,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,unchecked,Android AccessibilityNodeInfo
+direct,register,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+direct,settled,欢迎回来 / 账号已创建，但自动登录未完成 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+direct,submitbusy,欢迎回来 / 账号已创建，但自动登录未完成 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+direct,submitresult,欢迎回来 / 账号已创建，但自动登录未完成 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+direct,terms,拍照识鱼 / 法务复核中,,Android AccessibilityNodeInfo
+direct,termsback,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,unchecked,Android AccessibilityNodeInfo
+extra,cancelafter,欢迎回来 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+extra,cancelback,欢迎回来 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+extra,cancelbusy,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+extra,delayafter,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+extra,delaybusy,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+extra,expired,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+extra,home,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+extra,rehome,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+fixture,code,欢迎回来 / 创建账号 / 1.11.false.false / 2.14.true.false,,Android AccessibilityNodeInfo
+fixture,dropbefore,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,dropbusy,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,dropresult,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,duplicatebusy,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,duplicateresult,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,expire,欢迎回来 / 创建账号 / 1.11.false.false / 2.14.true.false,,Android AccessibilityNodeInfo
+fixture,home,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+fixture,loginfailbefore,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,loginfailbusy,欢迎回来 / 账号已创建，但自动登录未完成 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+fixture,loginfailresult,欢迎回来 / 账号已创建，但自动登录未完成 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+fixture,lost,创建账号 / 注册并登录 / 网络连接失败 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,missingid,欢迎回来 / 创建账号 / 1.11.false.false / 2.14.true.false,,Android AccessibilityNodeInfo
+fixture,missingtoken,欢迎回来 / 创建账号 / 1.11.false.false / 2.14.true.false,,Android AccessibilityNodeInfo
+fixture,rejectbefore,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,rejectbusy,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,rejectresult,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,timedout,创建账号 / 注册并登录 / 网络连接失败 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,timeoutbefore,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,timeoutbusy,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,timeoutresult,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+fixture,wrong,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+manual,home,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+manual,loginfill,欢迎回来 / 创建账号 / 1.11.false.false / 2.14.true.false,,Android AccessibilityNodeInfo
+manual,manualresult,个人中心 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+manual,profile,我的设置 / 已登录 · 尚未核对云端记录,,Android AccessibilityNodeInfo
+negative,backlogin,欢迎回来 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+negative,boundary,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+negative,checkneg,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+negative,filled,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,home,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+negative,ime,创建账号 / 1.0.false.true / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,imeback,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.true / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,large,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,login,欢迎回来 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+negative,narrow,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,next,创建账号 / 1.0.false.false / 2.0.true.true / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,offline,创建账号 / 注册并登录 / 1.11.false.false / 2.14.true.false / 3.9.false.false,checked,Android AccessibilityNodeInfo
+negative,register,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,returnhome,登录或注册 / 拍照识鱼 / 从相册选择,,Android AccessibilityNodeInfo
+negative,scroll,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,short,欢迎回来 / 创建账号 / 1.11.false.false / 2.2.true.false,,Android AccessibilityNodeInfo
+negative,shortresult,欢迎回来 / 创建账号 / 1.11.false.false / 2.2.true.false,,Android AccessibilityNodeInfo
+negative,switchlogin,欢迎回来 / 创建账号 / 1.11.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+negative,switchreg,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,topback,欢迎回来 / 创建账号 / 1.0.false.false / 2.0.true.false,,Android AccessibilityNodeInfo
+negative,unchecked,创建账号 / 注册并登录 / 1.0.false.false / 2.0.true.false / 3.0.false.false,unchecked,Android AccessibilityNodeInfo
+negative,unverified,创建账号 / 注册并登录 / 请先阅读并勾选 / 1.11.false.false / 2.14.true.false / 3.9.false.false,unchecked,Android AccessibilityNodeInfo
+negative,visible,欢迎回来 / 创建账号 / 1.11.false.false / 2.2.false.false,,Android AccessibilityNodeInfo

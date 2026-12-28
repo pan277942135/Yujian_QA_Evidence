@@ -1,0 +1,197 @@
+{
+  "schema": "REG01/1.4",
+  "run_id": "REG01-f8c73099-gcp01-03",
+  "previous_run_id": "REG01-f8c73099-gcp01-02",
+  "status": "FAIL",
+  "start_utc": "2026-12-28T03:41:05Z",
+  "end_utc": "2026-12-28T03:56:58.442+00:00",
+  "frozen_sha": "f8c730999f13b91f63f1145df0d9e30e14843ae2",
+  "actual_main": "8456b9f78258fabe228071e7a4e880903a415f6b",
+  "backend": "84f875ab77c097409e5c4b33fc1dba382d775600",
+  "apk_sha256": "8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+  "original_sha256": "c4c778cb0bbec6bab186ca6f06411016c420e4605c2f7a76087fc6978545e40a",
+  "device_code": "gcp01",
+  "tracks": [
+    "ORIGINAL reused 02",
+    "DIRECT",
+    "COMPAT",
+    "MANUAL_LOGIN",
+    "FIXTURE",
+    "BACKEND",
+    "STATIC",
+    "SIMULATED"
+  ],
+  "attempts": [
+    {
+      "device": "direct",
+      "attempt": 1,
+      "apk_sha256": "8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": true,
+      "launch_method": "launcher icon",
+      "actual_screen": "H03 -> A01",
+      "evidence": "events.csv"
+    },
+    {
+      "device": "negative",
+      "attempt": 1,
+      "apk_sha256": "8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": true,
+      "launch_method": "launcher icon",
+      "actual_screen": "H03 -> A01",
+      "evidence": "events.csv"
+    },
+    {
+      "device": "fixture",
+      "attempt": 1,
+      "apk_sha256": "8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": true,
+      "launch_method": "launcher icon",
+      "actual_screen": "H03 -> A01",
+      "evidence": "events.csv"
+    },
+    {
+      "device": "extra",
+      "attempt": 1,
+      "apk_sha256": "8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": true,
+      "launch_method": "launcher icon",
+      "actual_screen": "H03 -> A01",
+      "evidence": "events.csv"
+    },
+    {
+      "device": "compat",
+      "attempt": 1,
+      "apk_sha256": "8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": true,
+      "launch_method": "launcher icon",
+      "actual_screen": "H03 -> A01",
+      "evidence": "events.csv"
+    },
+    {
+      "device": "manual",
+      "attempt": 1,
+      "apk_sha256": "8b19193fcb0969ce2507cc56dabd9fdc44a50aca2bcc6a21d03f1cb897a37341",
+      "launch_attempted": true,
+      "process_seen": true,
+      "foreground_seen": true,
+      "first_frame_seen": true,
+      "home_interactive": true,
+      "launch_method": "launcher icon",
+      "actual_screen": "H03 -> A01",
+      "evidence": "events.csv"
+    }
+  ],
+  "launch_attempted": true,
+  "process_seen": true,
+  "foreground_seen": true,
+  "first_frame_seen": true,
+  "home_interactive": true,
+  "actual_screen": "DIRECT A01 partial success",
+  "launch_method": "launcher icon",
+  "counts": {
+    "PASS": 3,
+    "OBSERVED": 2,
+    "PARTIAL": 6,
+    "FAIL": 9,
+    "NOT_REACHED": 4
+  },
+  "rows": 24,
+  "coverage": 20,
+  "cross_track_coverage": 24,
+  "fully_passed": false,
+  "release_ready": false,
+  "first_blocker": "AUTH-09 unpublished agreement accepted. DIRECT GET profile 404.",
+  "direct": {
+    "register_http": 201,
+    "post_arrivals": 1,
+    "users_created": 1,
+    "login_http": 200,
+    "token_present": true,
+    "profile_http": 404,
+    "session": false,
+    "member_home": false,
+    "success_receipts_observed": 0,
+    "reopen": null,
+    "client_calls": null
+  },
+  "compat": {
+    "users_created": 1,
+    "login_http": 200,
+    "profile_http": 200,
+    "session": true,
+    "member_home": true,
+    "success_receipts_observed": 0,
+    "reopen": true,
+    "manual_login": true
+  },
+  "farthest": "DIRECT REG-11 -> A01 / COMPAT REG-15 -> A03",
+  "cleanup": {
+    "time": "2026-12-28T03:56:58.442+00:00",
+    "tracks": [
+      "negative",
+      "direct",
+      "fixture",
+      "compat",
+      "extra",
+      "manual"
+    ],
+    "users_and_catches_before_cleanup": {
+      "compat": [
+        1,
+        0
+      ],
+      "negative": [
+        0,
+        0
+      ],
+      "extra": [
+        2,
+        0
+      ],
+      "smoke": [
+        1,
+        0
+      ],
+      "fixture": [
+        2,
+        0
+      ],
+      "direct": [
+        1,
+        0
+      ]
+    },
+    "users_removed_with_db": 7,
+    "databases_removed": 6,
+    "avds_stopped_and_removed": 6,
+    "reverse_removed": 6,
+    "service_processes_exited": 6,
+    "temporary_login_secrets_removed": true,
+    "server_keys": "process memory released",
+    "retained": "private evidence, scripts, build and checksums",
+    "shared_resources_changed": false
+  },
+  "isolation": "offline AVD, adb reverse, loopback, seccomp, fresh SQLite",
+  "evidence": "evidence.csv",
+  "huawei": "HUAWEI_VISUAL_PENDING"
+}

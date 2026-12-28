@@ -1,0 +1,82 @@
+﻿轨道,用例,子项,状态,实测与限制,证据
+DIRECT,REG-00,版本与隔离,PASS,六台独立新机，原生回环包安装回读一致。DIRECT 空库、无会话、无恢复、零鱼获。,environment.md
+DIRECT,REG-01,首次启动,PASS,桌面单击冷启，晨湖游客空首页，无旧身份或提前弹窗。,screenshots/direct-home.png
+DIRECT,REG-02,启动体验,OBSERVED,图标后白底启动标记、浅色湖面再到首页。约 3.90 秒首次检出拍照语义，非精确可点击边界。,screenshots/direct-splash.png
+DIRECT,REG-03,唯一入口,PARTIAL,仅一个登录或注册热区，快门和相册可见。未做真实语音播报。,screenshots/direct-home.png
+DIRECT,REG-04,头像展开,PARTIAL,点一次到 A01。采样缺口不能排除短暂丢帧、双影或闪白。,keyframes/timeline.csv
+DIRECT,REG-05,登录空态,FAIL,欢迎回来与副标题正确，账号密码空，忘记密码存在。去注册入口实际为创建账号。,screenshots/direct-login.png
+DIRECT,REG-06,切换注册,PARTIAL,一次点击到 A02，昵称及两链接均可见。录屏无法分辨 330 ms 连续交接。,screenshots/direct-register.png
+DIRECT,REG-07,注册排版,FAIL,副标题为注册后，留住你的钓鱼轨迹。三行及主操作完整。,screenshots/direct-register.png
+DIRECT,REG-08,表单与协议,PARTIAL,两次返回字段长度不变、仍未勾选。独立未勾场景提示可见，注册到达零，客户端内部调用未知。,screenshots/direct-privacyback.png
+DIRECT,REG-09,正式协议,FAIL,两份正文显示待复核，无生效版本。测试同意后实际创建。,screenshots/direct-terms.png
+DIRECT,REG-10,有效注册,PASS,单击一次，服务收到一次注册并返回 201，用户 0→1，鱼获 0。,auth_events.csv
+DIRECT,REG-11,自动登录,FAIL,登录 200 且有凭据，自动读取本人 404，退回 A01，无保存会话。,screenshots/direct-submitresult.png
+DIRECT,REG-12,返回空首页,NOT_REACHED,DIRECT 资料失败，未到会员首页。,screenshots/direct-settled.png
+DIRECT,REG-13,成功回执,NOT_REACHED,DIRECT 未落地，未见成功回执，不能据此判回执功能。,screenshots/direct-settled.png
+DIRECT,REG-14,会员身份,NOT_REACHED,DIRECT 无会员会话，未进 A03。,screenshots/direct-settled.png
+DIRECT,REG-15,重进,NOT_REACHED,DIRECT 无有效会话，不能验证会员重进。,screenshots/direct-settled.png
+FIXTURE,REG-16,切换保留,FAIL,A01 填写显密再切 A02，两字段清空。切回仅账号恢复，显密复位。,screenshots/negative-switchreg.png
+FIXTURE,REG-17,边界与焦点,FAIL,21 组边界。无效值提示可见，提交未聚焦首错。合法边界仅核到达拒写层。,logs/boundary.csv
+FIXTURE,REG-18,并发与取消,PARTIAL,延迟下 Done 与追加双击只见一次注册。另一次返回取消后服务完成创建，迟到结果未接管。,screenshots/extra-cancelback.png
+FIXTURE,REG-19,部分成功,FAIL,资料 404 和登录 401 均提示已建号并退回，口令清空但新账号也丢失。,screenshots/fixture-loginfailresult.png
+FIXTURE,REG-20,网络与重复账号,FAIL,重复、拒绝、离线、超时和已提交后响应丢失均实测。已建号仍提示检查网络后重试。,screenshots/fixture-lost.png
+FIXTURE,REG-21,异常会话,FAIL,资料 ID 被替换后仍保存错误主体并进入首页，当即停测该身份。,screenshots/fixture-wrong.png
+FIXTURE,REG-22,可访问性,PARTIAL,窄屏、大字、减动、键盘、语义和返回已测。未开启读屏，减动下会员回执未核。,screenshots/negative-large.png
+DIRECT,REG-23,可发现性,OBSERVED,自动化按语义单击入口。部分成功提示未保留账号，可能增加重复操作。没有真人犹豫数据。,screenshots/direct-submitresult.png
+FIXTURE,REG-17,账号 2,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 3,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 32,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 33,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 space,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 trim,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 zh,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 under,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,账号 dash,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,昵称 empty,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,昵称 space,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,昵称 zh,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,昵称 emoji,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,昵称 20,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,昵称 21,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,口令 space,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,口令 5,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,口令 6,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,口令 72,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+FIXTURE,REG-17,口令 73,FAIL,错误提示 True，焦点 False，服务到达 0，拒写,logs/boundary.csv
+FIXTURE,REG-17,口令 utf,PARTIAL,错误提示 False，焦点 False，服务到达 1，拒写,logs/boundary.csv
+ORIGINAL,REG-01–08,前批复用,PARTIAL,02 批原件前段独立核验，原件不注册,environment.md
+SIMULATED,REG-00,两项脚本,SIMULATED,仅参考断言,environment.md
+BACKEND,REG-10–11,独立联调,PASS,隔离预检，注册、登录、本人和鱼获查询成功,auth_events.csv
+DIRECT,REG-08,用户协议,PASS,返回同一页，仍未选，三个字段长度保持,screenshots/direct-termsback.png
+DIRECT,REG-08,隐私政策,PASS,仍未选，原输入继续成功注册,screenshots/direct-privacyback.png
+FIXTURE,REG-08,未勾选提示,PARTIAL,完整字段下提示可见，拒写层到达零，内部计数未知,screenshots/negative-unverified.png
+COMPAT,REG-10,新身份单击,PASS,唯一 201，真实库新增一人,auth_events.csv
+COMPAT,REG-11,自动登录及资料,PASS,映射后两步 200，会话与主体相符,events.csv
+COMPAT,REG-12,会员首页,PASS,个人中心语义，鱼获查询 200，库中为零,screenshots/compat-settled.png
+COMPAT,REG-13,落地回执,FAIL,原速录屏进入后未见反馈，前后台与重进未见重放,videos/compat-result.mp4
+COMPAT,REG-14,设置,PARTIAL,资料一致，三项均 0，界面仍写尚未核对云端记录,screenshots/compat-profile.png
+COMPAT,REG-15,重进,PASS,同一会话，复核身份为真，无再次建号,screenshots/compat-reprofile.png
+MANUAL_LOGIN,REG-15,新机手动登录,PASS,复用 COMPAT 账号，初始会话空，登录后资料与会话一致,screenshots/manual-profile.png
+FIXTURE,REG-16,显密及切回,FAIL,无效演示串显密后切换，返回时隐藏，口令未保留,screenshots/negative-switchlogin.png
+FIXTURE,REG-16,系统返回,PARTIAL,回到原首页，时长采样不足,videos/negative-return.mp4
+FIXTURE,REG-17,短口令登录,PARTIAL,两位无效演示串可到登录服务，返回 401，未创建弱口令身份,auth_events.csv
+FIXTURE,REG-18,返回取消,PASS,延迟 4 秒，先返回后 201，无登录，无会话,screenshots/extra-cancelafter.png
+FIXTURE,REG-18,Done 与连点,PARTIAL,IME 动作为真，追加双击，只有一次注册到达，双击是否均命中未知,videos/extra-delay.mp4
+FIXTURE,REG-19,登录失败,FAIL,201 后注入 401，登录页两个字段均空,screenshots/fixture-loginfailresult.png
+DIRECT,REG-19,资料失败,FAIL,201、200、404 后两个字段均空,screenshots/direct-submitresult.png
+FIXTURE,REG-20,重复,PASS,同库已知账号 409，无增量,screenshots/fixture-duplicateresult.png
+FIXTURE,REG-20,明确拒绝,PASS,422，未建号，保留表单,screenshots/fixture-rejectresult.png
+FIXTURE,REG-20,服务离线,PARTIAL,停止本批负向服务，未建号，显示通用重试提示,screenshots/negative-offline.png
+FIXTURE,REG-20,等待超时,PARTIAL,未提交，前端提示网络失败，服务稍后结束为 504,screenshots/fixture-timedout.png
+FIXTURE,REG-20,提交后丢失,FAIL,持久化后延后响应 39 秒，客户端超时，未手工重发,screenshots/fixture-lost.png
+FIXTURE,REG-21,缺令牌,PASS,未进入资料调用，无会话,screenshots/fixture-missingtoken.png
+FIXTURE,REG-21,缺 ID,PASS,未保存会话,screenshots/fixture-missingid.png
+FIXTURE,REG-21,异常业务码,PASS,HTTP 200 内业务失败，未保存,screenshots/fixture-code.png
+FIXTURE,REG-21,过期响应,PASS,资料 401，未保存会话,screenshots/fixture-expire.png
+FIXTURE,REG-21,失效回调,PASS,保留数据重启后资料 401，清除会话，回游客,screenshots/extra-expired.png
+FIXTURE,REG-21,错归属,FAIL,错误 ID 被存入会话，停止该身份,events.csv
+FIXTURE,REG-22,窄屏与大字,PARTIAL,570 × 1266，1.3 倍，链接分行且主按钮可见,screenshots/negative-large.png
+FIXTURE,REG-22,减动,PARTIAL,动画倍率 0，表单与返回可达，成功回执未测,screenshots/negative-topback.png
+FIXTURE,REG-22,键盘与焦点,PARTIAL,真实键盘压缩，Tab 焦点至密码，系统返回收键盘。软键盘 Next 未独立验证,screenshots/negative-next.png
+FIXTURE,REG-22,读屏,PARTIAL,仅 Android 无障碍节点，未开有声读屏,logs/nodes.csv
+FIXTURE,REG-22,顶部返回,PASS,从注册回登录,screenshots/negative-topback.png

@@ -1,0 +1,46 @@
+{
+  "time": "2026-12-28T03:56:58.442+00:00",
+  "tracks": [
+    "negative",
+    "direct",
+    "fixture",
+    "compat",
+    "extra",
+    "manual"
+  ],
+  "users_and_catches_before_cleanup": {
+    "compat": [
+      1,
+      0
+    ],
+    "negative": [
+      0,
+      0
+    ],
+    "extra": [
+      2,
+      0
+    ],
+    "smoke": [
+      1,
+      0
+    ],
+    "fixture": [
+      2,
+      0
+    ],
+    "direct": [
+      1,
+      0
+    ]
+  },
+  "users_removed_with_db": 7,
+  "databases_removed": 6,
+  "avds_stopped_and_removed": 6,
+  "reverse_removed": 6,
+  "service_processes_exited": 6,
+  "temporary_login_secrets_removed": true,
+  "server_keys": "process memory released",
+  "retained": "private evidence, scripts, build and checksums",
+  "shared_resources_changed": false
+}
