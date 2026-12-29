@@ -1,0 +1,11 @@
+stable_id,legacy_ids,priority,first_seen,steps,expected,actual,case_ids,first_bad_frame_or_event,location,cause,analysis,attempts,fix_sha,verify_sha,verify_evidence,status,dependency
+ROUTE,ROUTE,P0,R27-R1,拍照页相册 A01 A02 A04 A05,SWIM,4 张预标选择前游，3 张达到距离。图 01 轴向净移约 −0.02 px。暗光、带竿仍原地。,C006 C019 C023 A01,R01/gui/motion/motion.json,RealmMaster.revealShadow / PoseRecovery.choose,PARTIAL,首个错误状态已从方向为空推进至预标前游无净移。转向偏差或网格失效可能导致降级，实际原因尚未锁定。,3,0356e363ce36207c56e1111d63ff132132995c2a,0356e363ce36207c56e1111d63ff132132995c2a,T1/R02/cases.csv,CAPPED,
+FOREIGN_LINE,FOREIGN_LINE,P0,R27-R1,相册 A43,禁动区域保持原位，不随鱼分离,抽帧未见此前长线，缺逐帧禁区证明,A43-entry,R01/line/s3420.png,FishContourDistanceField / ScanWave,PARTIAL,距离场仍采样原遮罩，独立运动已使用隔离层。需要逐帧比对。,3,0356e363ce36207c56e1111d63ff132132995c2a,0356e363ce36207c56e1111d63ff132132995c2a,T1/R02/cases.csv,CAPPED_PENDING_EVIDENCE,
+FOREIGN_HAND,FOREIGN_HAND,P0,R27-R1,相册 A45,禁动区域保持原位，不随鱼分离,抽帧未见整只手腕，鱼身存在遮挡缺口，全帧未签收,A45-entry,R01/grip/s3420.png,FishContourDistanceField / ScanWave,PARTIAL,距离场仍采样原遮罩，独立运动已使用隔离层。需要逐帧比对。,3,0356e363ce36207c56e1111d63ff132132995c2a,0356e363ce36207c56e1111d63ff132132995c2a,T1/R02/cases.csv,CAPPED_PENDING_EVIDENCE,
+POSITIVE_LOW,POSITIVE_LOW,P1,R27-R1,A16/A17,真实识别后前游,分类出口未达可信揭晓,C021 C022,R01/bright/end.xml,classifier decision gate,PARTIAL,实测模型分流先于动作计划，保留真实阈值，不强改分类结果。,3,,0356e363ce36207c56e1111d63ff132132995c2a,T1/R02/cases.csv,CAPPED,
+SHUTTER_TIMEOUT,,P0,T1-R01,API30 首次授权后拍照,成功交接或释放冻结并允许重试,15054 ms 恢复并重绑，未成功交付本次照片,api30-shutter,low/R01/camera-system,IdentifyScreen / CameraX,PARTIAL,静态相机请求前预览正常。主线程按期退役并重新绑定，关闭前无相机照片交付。,2,0356e363ce36207c56e1111d63ff132132995c2a,0356e363ce36207c56e1111d63ff132132995c2a,T1/R02/cases.csv,OPEN,
+MODEL_ORIENTATION,,P1,T1-R01,方向重试夹具,CCW90,ORIGINAL,仪器测试,DetectorOrientationRetryRuntimeTest,detector orientation,PARTIAL,测试说明绑定的模型与当前包不同。不能放宽判定或替换部署模型。,2,,0356e363ce36207c56e1111d63ff132132995c2a,R02/real.txt,OPEN,模型与样本适用性复核
+BANDS,BANDS,原报告,R27-R1,,,鱼体条带与断续,,,,PARTIAL,,,,,,LEGACY_PENDING,历史诊断与本次复核分列，未扩大关闭范围
+CAMERA_FRAME,CAMERA_FRAME,原报告,R27-R1,,,历史快门构图偏移，本包静态冻结样本达标，全部条件未签收,,,,PARTIAL,,,,,,LEGACY_PENDING,历史诊断与本次复核分列，未扩大关闭范围
+RESIZE,RESIZE,原报告,R27-R1,,,窗口重建连续性未全量验收,,,,PARTIAL,,,,,,LEGACY_PENDING,历史诊断与本次复核分列，未扩大关闭范围
+CACHE,CACHE,原报告,R27-R1,,,渲染报告缓存与旧仪器回读问题，当前 380 帧可回读,,,,PARTIAL,,,,,,LEGACY_PENDING,历史诊断与本次复核分列，未扩大关闭范围
