@@ -13,3 +13,5 @@
 [T1 R02 首批实测](https://github.com/pan277942135/Yujian_QA_Evidence/blob/08704f2e02696e5a42671ace008333fc75bfc134/NIGHT_1229/N1229-43d28a9/T1/R02/INITIAL.md) · [Android CI 成功](https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52583254538) · [控制面成功](https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52583254596)。图 01 分支恢复但净位移不足。继续同包采集。
 
 [T1 R02 结论](T1/R02/REPORT.md) · 实测 0356e36，剩余 1 轮冻结。同门禁含历史累计已达三次，需要联合诊断。T2、T3、T4 仅继续独立范围。
+
+[T1 R02 封轮](https://github.com/pan277942135/Yujian_QA_Evidence/blob/e12975bed98c195bf372b501abed71e7b4e450b5/NIGHT_1229/N1229-43d28a9/T1/R02/REPORT.md) · [T2 R01 初筛](T2/R01/QUICK.md)。本机复用 0356e36，T2 已进入 1/3，余 2 轮。
