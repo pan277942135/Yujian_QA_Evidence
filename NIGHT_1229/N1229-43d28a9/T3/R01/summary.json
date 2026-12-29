@@ -1,0 +1,60 @@
+{
+  "round": "R01",
+  "source_sha": "0356e363ce36207c56e1111d63ff132132995c2a",
+  "apk_sha256": "3cd4b3466efa0068332b4b36fb55edb5fd3b70771c8a7969c0fbc9f1d74523f6",
+  "plan_sha256": "b352a2306c5fb8f71ecff50bbc676e9cd6e5c5a7b13e4ed7b55c8a8eefe12139",
+  "attempts": 52,
+  "controlled": 30,
+  "ordinary": 22,
+  "groups": {
+    "PASS": 0,
+    "FAIL": 0,
+    "BLOCKED": 63,
+    "NOT_RUN": 4
+  },
+  "device": {
+    "PASS": 314,
+    "FAIL": 0,
+    "BLOCKED": 832,
+    "NOT_RUN": 48
+  },
+  "host": {
+    "PASS": 3,
+    "FAIL": 0,
+    "BLOCKED": 25,
+    "NOT_RUN": 20
+  },
+  "hardware": {
+    "PASS": 0,
+    "FAIL": 0,
+    "BLOCKED": 19,
+    "NOT_RUN": 0
+  },
+  "checked_ids": 1194,
+  "issue_ids": [],
+  "alerts": 1,
+  "time_rows": 959,
+  "video_hash": "sealed capture manifest",
+  "inputs": {
+    "fresh30": {
+      "installed": "c055f08318751af705752b271433adbadd3c947386faaa237c166d67195fad99",
+      "device": "7cdad9380bdad2e30980b7add1c066103038ca17650ddd82642d31ab137a82b7",
+      "manifests": "7b18ba364a30a0382e0906d97947ddfed6ad8bcf6f23d6f4f7aa6e62a2984ae7"
+    },
+    "fresh36": {
+      "installed": "46d01987a535533ec4ef77e21c795e2e37e21109caca6daa473bf60bd93afff5",
+      "device": "2ec7ed9c0db383870f1617957a2746732d630410dbb264478abd03961d8ab8f1",
+      "manifests": "7b18ba364a30a0382e0906d97947ddfed6ad8bcf6f23d6f4f7aa6e62a2984ae7"
+    },
+    "skip36": {
+      "installed": "f1f51e72484ca4818d11c6b84720b44ba387a48d3e071ff9a327c85be2cf8af5",
+      "device": "211193567e3826b2f61afb62636daf9a8937598a0bbac859d8dea28e1beb6583",
+      "manifests": "7b18ba364a30a0382e0906d97947ddfed6ad8bcf6f23d6f4f7aa6e62a2984ae7"
+    },
+    "upgrade30": {
+      "installed": "53ccdcb03e8e545a32959ff7b8d3394fa84c0dd0b150ce356ced763e660ecd37",
+      "device": "c50af307e87e551b5c4f72cb7eb0c88e527a16abecb5163fb8dce5ec37c90051",
+      "manifests": "7b18ba364a30a0382e0906d97947ddfed6ad8bcf6f23d6f4f7aa6e62a2984ae7"
+    }
+  }
+}

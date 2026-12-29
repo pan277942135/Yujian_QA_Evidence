@@ -1,0 +1,7 @@
+capture,stage,duration_ms
+fresh30-firstReal,DETECTOR,558
+fresh30-firstReal,CLASSIFIER,1281
+fresh30-firstReal,MAGIC_TOUCH,11900
+fresh36-firstReal,DETECTOR,243
+fresh36-firstReal,CLASSIFIER,226
+fresh36-firstReal,MAGIC_TOUCH,7520

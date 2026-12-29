@@ -1,0 +1,6 @@
+stable_id,legacy_ids,priority,first_seen,steps,expected,actual,case_ids,first_bad_frame_or_event,location,cause,analysis,attempts,fix_sha,verify_sha,verify_evidence,status,dependency
+DEMO_CLOCK,,P2,T3/R01,实测三鱼五境,事件单调且逐帧对齐,API30 存在同帧时钟重复，W03 的两个动作时间不同,W03 W04 W11 W14 W15,实测三鱼五境,clock-exceptions.csv,PARTIAL,不把重复时刻当成新帧，需进一步对齐实际呈现,1,,,clock-exceptions.csv,BLOCKED,不把重复时刻当成新帧，需进一步对齐实际呈现
+BRAND_VIS,,P2,T3/R01,启动和图标,主题及场景完整对齐,桌面、安装器、主题和遮罩人工对照不全,B01 B02 S01,启动和图标,host.csv,PARTIAL,资源、实屏及人工审查分开,1,,,host.csv,BLOCKED,资源、实屏及人工审查分开
+ONBOARD_VIS,,P2,T3/R01,首次交接与鱼境,真实可见帧匹配,部分时标缺相邻证据，异常路径未穷尽,O01 G01-G07,首次交接与鱼境,timing.csv,PARTIAL,算法证据已回收，像素、触感与交接不能代签,1,,,timing.csv,BLOCKED,算法证据已回收，像素、触感与交接不能代签
+UPGRADE_AUTH,,P1,T3/R01,升级与登录态,原身份与真实数据保留,双账号与升级登录迁移无隔离身份,O01-02 G05,升级与登录态,cases.csv,PARTIAL,仅使用隔离游客,1,,,cases.csv,BLOCKED,仅使用隔离游客
+PHONE,,P2,T3/R01,设备现场,真机实测,未接入授权真机,hardware,设备现场,hardware.csv,PARTIAL,现场帧率、颜色与触感不可在模拟器签字,1,,,hardware.csv,BLOCKED,现场帧率、颜色与触感不可在模拟器签字

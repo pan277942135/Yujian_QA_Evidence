@@ -1,0 +1,39 @@
+entry,device_alias,stage,clock,valid,p50_ms,p95_ms,max_ms
+受控种子,API30,ALBUM采样区间,Choreographer 相对首采样 ms,30,658.294,1242.476,1266.68
+受控种子,API30,CLOSE采样区间,Choreographer 相对首采样 ms,15,450.013,483.299,483.315
+受控种子,API30,FULL采样区间,Choreographer 相对首采样 ms,15,700.012,733.332,733.342
+受控种子,API30,ID采样区间,Choreographer 相对首采样 ms,15,3299.951,3338.23,3349.979
+受控种子,API30,JUMP采样区间,Choreographer 相对首采样 ms,15,6466.653,6543.437,6566.608
+受控种子,API30,LAND 目标 3720 ms,LAND 局部时钟 ms,1,3716.665,3716.665,3716.665
+受控种子,API30,LAND采样区间,Choreographer 相对首采样 ms,15,3716.777,3733.416,3733.468
+受控种子,API30,PICK采样区间,Choreographer 相对首采样 ms,15,783.351,1416.704,1650.104
+受控种子,API30,SWIM采样区间,Choreographer 相对首采样 ms,15,15050.031,15221.606,15233.2
+受控种子,API30,实际录像区间,PTS ms,15,38350.211,39876.087,40442.822
+受控种子,API36,ALBUM采样区间,Choreographer 相对首采样 ms,30,725.0,1592.5,1600.0
+受控种子,API36,CLOSE采样区间,Choreographer 相对首采样 ms,15,450.0,483.333,483.333
+受控种子,API36,FULL采样区间,Choreographer 相对首采样 ms,15,700.0,771.667,783.333
+受控种子,API36,ID 目标 3170 ms,ID 局部时钟 ms,1,3166.667,3166.667,3166.667
+受控种子,API36,ID采样区间,Choreographer 相对首采样 ms,15,3316.667,3350.0,3350.0
+受控种子,API36,JUMP 目标 6340 ms,JUMP 局部时钟 ms,1,6333.333,6333.333,6333.333
+受控种子,API36,JUMP采样区间,Choreographer 相对首采样 ms,15,6516.666,6843.333,6983.333
+受控种子,API36,LAND 目标 1107 ms,LAND 局部时钟 ms,1,1116.667,1116.667,1116.667
+受控种子,API36,LAND采样区间,Choreographer 相对首采样 ms,15,3716.667,3733.333,3733.333
+受控种子,API36,PICK采样区间,Choreographer 相对首采样 ms,15,800.0,1806.667,2016.667
+受控种子,API36,SWIM采样区间,Choreographer 相对首采样 ms,15,15116.666,15708.333,15999.999
+受控种子,API36,实际录像区间,PTS ms,15,46268.7,57776.765,60069.133
+普通入口,API30,MODEL_END model=CLASSIFIER,设备相册点击相对 ms,1,3188.859,3188.859,3188.859
+普通入口,API30,MODEL_END model=DETECTOR,设备相册点击相对 ms,1,1718.859,1718.859,1718.859
+普通入口,API30,MODEL_END model=MAGIC_TOUCH,设备相册点击相对 ms,1,13743.859,13743.859,13743.859
+普通入口,API30,V3_T0,设备相册点击相对 ms,1,1120.859,1120.859,1120.859
+普通入口,API30,am-start-1,"AM TotalTime, ms",10,749.0,2044.35,2061.0
+普通入口,API30,am-start-2,"AM TotalTime, ms",3,199.0,582.4,625.0
+普通入口,API30,transfer=RESULT_DRAWN,设备相册点击相对 ms,1,29556.859,29556.859,29556.859
+普通入口,API30,实际录像区间,PTS ms,10,21278.661,101784.687,104410.367
+普通入口,API36,MODEL_END model=CLASSIFIER,设备相册点击相对 ms,1,2496.566,2496.566,2496.566
+普通入口,API36,MODEL_END model=DETECTOR,设备相册点击相对 ms,1,2214.566,2214.566,2214.566
+普通入口,API36,MODEL_END model=MAGIC_TOUCH,设备相册点击相对 ms,1,9854.566,9854.566,9854.566
+普通入口,API36,V3_T0,设备相册点击相对 ms,1,1896.566,1896.566,1896.566
+普通入口,API36,am-start-1,"AM TotalTime, ms",12,1869.5,2755.45,3141.0
+普通入口,API36,am-start-2,"AM TotalTime, ms",2,1043.5,1781.95,1864.0
+普通入口,API36,transfer=RESULT_DRAWN,设备相册点击相对 ms,1,29932.566,29932.566,29932.566
+普通入口,API36,实际录像区间,PTS ms,12,20517.355,98645.082,116059.5

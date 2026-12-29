@@ -21,3 +21,5 @@
 [T2 R01 结果](T2/R01/REPORT.md) · [翻卡性能回执](https://github.com/pan277942135/Yujian_QA_Evidence/blob/a13ace1a6285910e2bf020dc9e3d1e651ae09115/NIGHT_1229/N1229-43d28a9/T2/R01/PERFORMANCE.md)。本地 0356e36，119 次采集。已用 1/3，余 2。T3 接续。
 
 [T2 第一轮封存](https://github.com/pan277942135/Yujian_QA_Evidence/blob/edf6c95a0bbacde6da7708a98a53599cfa495aac/NIGHT_1229/N1229-43d28a9/T2/R01/REPORT.md) · [T3 主机与 630 组算法](T3/R01/API36.md)。本地 0356e36，T3 已用 1/3。
+
+[T3 主机阶段回执](https://github.com/pan277942135/Yujian_QA_Evidence/blob/6af267e51ce5862277afbd50c435ca414b360159/NIGHT_1229/N1229-43d28a9/T3/R01/API36.md) · [T3 首轮](T3/R01/REPORT.md)。本地 0356e36，30 个受控组合完成。T3 首轮结束，剩余 2 轮冻结，独立 T4 集中修复。
