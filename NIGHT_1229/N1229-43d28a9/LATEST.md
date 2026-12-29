@@ -29,3 +29,5 @@
 [T4 软件门禁](https://github.com/pan277942135/Yujian_QA_Evidence/blob/c26a2c8317f95e8ae3cac99de230cc6d96a3016d/NIGHT_1229/N1229-43d28a9/T4/R01/BUILD.md) · [T4 逐项判定](https://github.com/pan277942135/Yujian_QA_Evidence/blob/ff8ffcdab7cb0156693d8df8784f877369e1e7d6/NIGHT_1229/N1229-43d28a9/T4/R01/cases.csv) · [首轮诊断](T4/R01/REPORT.md)。9ebb441，状态 cae9c1d，两项 CI 通过。1/5，余 4。
 
 [T4 首轮封存](https://github.com/pan277942135/Yujian_QA_Evidence/blob/f609edea1ccaac09d21bbe416b6803cb9ee6fb04/NIGHT_1229/N1229-43d28a9/T4/R01/REPORT.md) · [统一交接](FINAL.md) · [问题台账](ISSUES.csv)。主干 cae9c1d，实测 9ebb441，余 1/2/2/4，暂停待审。
+
+[首轮统一交接快照](https://github.com/pan277942135/Yujian_QA_Evidence/blob/868633f5dce350683fd8f668fd7185eff8dd474c/NIGHT_1229/N1229-43d28a9/FINAL.md)。负责人追加 T4 两轮。第 2 轮 [软件门禁](T4/R02/BUILD.md)，主干 ae17065。
