@@ -1,0 +1,19 @@
+{
+  "source_sha": "0356e363ce36207c56e1111d63ff132132995c2a",
+  "apk_sha_from_manifest": "3cd4b3466efa0068332b4b36fb55edb5fd3b70771c8a7969c0fbc9f1d74523f6",
+  "fixture_sha256": "1aeb05a961e66e573fb4679341e446da5994a8b54262acd7d1f7c444a17b1f31",
+  "observed_sha256": "f7e8d65b91e540d658edf354790f105883f9c1d87f0036d53401932a70076948",
+  "expected": 630,
+  "returned": 630,
+  "complete": 630,
+  "within": 630,
+  "diff": 0,
+  "missing": 0,
+  "fields_expected": 17010,
+  "fields_finite": 17010,
+  "fields_within": 17010,
+  "unique_geometry_inputs": 126,
+  "combos": 15,
+  "scope": "JVM production geometry only. Five realms share geometry. Scene UV sampled via mesh.point. Depth and projected length derived from production coordinates. Visual, interaction, events and device timing unverified.",
+  "criteria": "1 design unit including L2. Local conservative 1e-5 absolute for angles and wetness, CSV precision. DIFF requires review."
+}

@@ -19,3 +19,5 @@
 [T2 首轮初筛归档](https://github.com/pan277942135/Yujian_QA_Evidence/blob/448f291a32cdcb951e3ed79796c0db730a2429e1/NIGHT_1229/N1229-43d28a9/T2/R01/QUICK.md) · [性能阶段](T2/R01/PERFORMANCE.md)。负责人调整为全任务首轮优先，保留 T1 两轮和独立停测，T2、T3 不开第二轮。集中修复由 T4 首轮处理，随后交统一审视。
 
 [T2 R01 结果](T2/R01/REPORT.md) · [翻卡性能回执](https://github.com/pan277942135/Yujian_QA_Evidence/blob/a13ace1a6285910e2bf020dc9e3d1e651ae09115/NIGHT_1229/N1229-43d28a9/T2/R01/PERFORMANCE.md)。本地 0356e36，119 次采集。已用 1/3，余 2。T3 接续。
+
+[T2 第一轮封存](https://github.com/pan277942135/Yujian_QA_Evidence/blob/edf6c95a0bbacde6da7708a98a53599cfa495aac/NIGHT_1229/N1229-43d28a9/T2/R01/REPORT.md) · [T3 主机与 630 组算法](T3/R01/API36.md)。本地 0356e36，T3 已用 1/3。
