@@ -1,1 +1,9 @@
-[T1 R01 49 次入口与保存复核](T1/R01/EXPOSURE.md) · 未封轮，剩余 2 次新候选。另见 [首批定位](T1/R01/INITIAL.md) 和 [五鱼](T1/R01/FIVE.md)。未发布。
+# N1229-43d28a9
+
+开发主干，未发布。按顺序查阅以下回执。
+
+- [M0–M3 接管、准入与审查](https://github.com/pan277942135/Yujian_QA_Evidence/blob/499cd7fdbc88cbf465155e2722cd72a32c7ea601/NIGHT_1229/N1229-43d28a9/M3/REPORT.md) · 43d28a9
+- [M4 合并及恢复](https://github.com/pan277942135/Yujian_QA_Evidence/blob/2d519b8824e462516dbe9a48b8d559dcbd458b22/NIGHT_1229/N1229-43d28a9/M4/REPORT.md) · 132ac5a
+- [M5 设备候选](https://github.com/pan277942135/Yujian_QA_Evidence/blob/c56d716ff80e71716f2074e78d4d275ea67c2e59/NIGHT_1229/N1229-43d28a9/M5/REPORT.md) · eba7161 和状态 4d2b755 已回读。[Android CI 成功](https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52560290940)
+- [T1 R01 进展](https://github.com/pan277942135/Yujian_QA_Evidence/blob/494abad8542f6a76dfd3a119d4feb9385d308e2f/NIGHT_1229/N1229-43d28a9/T1/R01/EXPOSURE.md) · [本轮结论](T1/R01/REPORT.md)。已测 eba7161，未通过，剩余 2 轮。
+- T2、T3、T4 未开轮，分别剩余 3、3、5。
