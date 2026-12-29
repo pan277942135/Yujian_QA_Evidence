@@ -7,3 +7,5 @@
 - [M5 设备候选](https://github.com/pan277942135/Yujian_QA_Evidence/blob/c56d716ff80e71716f2074e78d4d275ea67c2e59/NIGHT_1229/N1229-43d28a9/M5/REPORT.md) · eba7161 和状态 4d2b755 已回读。[Android CI 成功](https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52560290940)
 - [T1 R01 进展](https://github.com/pan277942135/Yujian_QA_Evidence/blob/494abad8542f6a76dfd3a119d4feb9385d308e2f/NIGHT_1229/N1229-43d28a9/T1/R01/EXPOSURE.md) · [本轮结论](T1/R01/REPORT.md)。已测 eba7161，未通过，剩余 2 轮。
 - T2、T3、T4 未开轮，分别剩余 3、3、5。
+
+[T1 R01 封轮](https://github.com/pan277942135/Yujian_QA_Evidence/blob/b95fae731dfa5642d6e4ec8f2b104b07f99d92cd/NIGHT_1229/N1229-43d28a9/T1/R01/REPORT.md) · [批修与本地构建](T1/R01/REPAIRS.md) · main 0356e36，状态 f56c0dd。T1 R02 已安装并进入五鱼，剩余新候选 1、3、3、5。R02 实屏验收进行中。
