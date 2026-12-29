@@ -1,0 +1,37 @@
+{
+  "source": "0356e363ce36207c56e1111d63ff132132995c2a",
+  "tree": "f56c0ddc6e9e775ca4a3fb603e3b6c39642fada4",
+  "plan": "f9c1c0aa73980414ac5a2391af636587708e5c93b00af0808c87940a6f960f4e",
+  "groups": {
+    "PASS": 2,
+    "BLOCKED": 117,
+    "NOT_RUN": 66,
+    "FAIL": 1
+  },
+  "counts": {
+    "PASS": 42,
+    "BLOCKED": 490,
+    "NOT_RUN": 369,
+    "FAIL": 5
+  },
+  "hardware_pending": 18,
+  "attempts": 119,
+  "start": "2026-12-29T19:59:23+00:00",
+  "end": "2026-12-29T21:53:46+00:00",
+  "files": {
+    "latency.csv": "b1c57389eda54851b53d89ba404b914f4ebb79e270d627d592e304d88d94a5a8",
+    "distributions.csv": "60ea6de8f7071e8838eb5af04089cceec0e5ccacd4951fa0a6f6c479fd951401",
+    "QUICK.md": "e4e988dc8e5ff49faf5432a952276357c4c998147f50415e367c297d1f9c8eb8",
+    "memory.csv": "db22dc69b7c51e5ffb03430df44a177993f79021aafb58acdc1c5f345efc11c1",
+    "timing.csv": "c944469fb1e087768e45eb8edeae96319ec19b532d4e62c6418c8daaf4955a62",
+    "carousel.csv": "2e3697b46fc4a573f86b335cd4209347ae2dd949b473a34e2fd1c01a974af8f8",
+    "materials.csv": "8a769e7420bf5f157f3fea2cdcf4649f822ae2eaa5390c70e3e4b05cefc86381",
+    "PERFORMANCE.md": "5040114d3a68c31261201cce79953d30c136299a068459bc4252ff42b9a09d3e",
+    "evidence-index.csv": "77a05b40b50a6b2cc38910659d9961dc17f1363dce121a2060c79affa5c506ae",
+    "cases.csv": "bce7e90c7b7c192b508cc58698a4bb7da4f99af52b526a2175d4ab512b7a816b",
+    "captures.csv": "55e30a42f7b8aad96abd75954e91e281e1f486e0b6f2fe7a854806a0557f7a44",
+    "issues.csv": "4a30fe1998d0986c21ad9fd1e460a5cf507b80b705cec1710470c164d0a23caa",
+    "REPORT.md": "e42e33fc27b11795d968d096fe29999122af94fac684885797e040d6767ffe96",
+    "hardware.csv": "718303743ecf0050f9c878ee0056fb821d14d55a13f5982ea4952cff5c09ae67"
+  }
+}

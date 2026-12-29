@@ -1,0 +1,7 @@
+stable_id,legacy_ids,priority,first_seen,steps,expected,actual,case_ids,first_bad_frame_or_event,location,cause,analysis,attempts,fix_sha,verify_sha,verify_evidence,status,dependency
+STALL,HD/P01 HD/P02,P1,T2/R01,四卡 C/D 预热后连续操作,流畅换卡,关录仍有超过半秒的帧耗时,P01@36.01 P01@36.02 P01@36.03 P01@36.04 P01@36.05,perf0 第一次换卡,AquaGlassHeroCard / AquaGlassBackdrop,PARTIAL,主机 345 次 C0 生成，重复计划及额外水面 GPU 快照可优化。合成与宿主贡献待分离,1,,,carousel.csv latency.csv materials.csv,OPEN,T4 同栈复验
+AUTH_ENV,D01 D02 AUTH,P1,T2/R01,注册和跨账号,隔离账号正反例,无已授权双账号，注册关闭,AUTH D01-D03 SAVE09-16,登录入口,注册服务,CONFIRMED,不发注册，不越权登录,1,,,hardware.csv cases.csv,BLOCKED,隔离账号和故障注入
+TEST_COPY,AUTH,P2,T2/R01,本地受控用例,与现行界面一致,13 项中 5 个断言失败,AUTH,local instrument,AccountPrivacyRuntimeTest / AccountR2LocalRuntimeTest,PARTIAL,文案、法律文件入口与测试不一致，不据此签账号能力,1,,,quick36/t2_local,OPEN,T4 测试修订
+DETAIL_B,A02 P02,P2,T2/R01,点详情翻面,有鱼境时双面翻转,当前卡片无可用翻面入口,P02 A02,detailPerf,详情图层,HYPOTHESIS,需另备已证明具备有效鱼境的同源记录,1,,,cards36/t2_detailPerf,BLOCKED,有效鱼境前置
+NOTE_INPUT,RES/R21 RES/R22,P1,T2/R01,结果页连续和分段输入,输入完整保留,API36 分段发送 132，原有 5，实际 102。关键盘后保留现值。,RES/R21 RES/R22,notePaced/typed,ResultSurface / 系统输入服务,PARTIAL,高速注入有过期丢弃。分段未见同类丢弃仍有输入法同步警告。需区分应用状态与系统递交。,1,,,cards36/t2_notePaced,OPEN,可控 IME 或真机
+GUIDE_POSTER,B04,P2,T2/R01,受控海报连翻,扇面与海报同步,fivePostersWrapAndFanStaysInSync 节点不可见,B04,additionalLocal,FishGuideR2RuntimeTest 138,PARTIAL,8/9 通过。区分时钟、控件命名与实际不可见。,1,,,cards36/t2_additionalLocal,OPEN,定位控制条件

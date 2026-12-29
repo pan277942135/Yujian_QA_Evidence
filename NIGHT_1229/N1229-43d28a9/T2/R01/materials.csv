@@ -1,0 +1,6 @@
+device,attempt,C0,new_plan_prefixes,C0_pixel_bytes,draw_receipts,AGSL,Canvas
+cards36,t2_perf0,86,4,118169504,100,76,175
+cards36,t2_perf1,87,4,119558884,96,71,177
+cards36,t2_perf2,87,4,119589516,98,70,174
+cards36,t2_perf3,85,4,116718860,98,77,175
+cards30,t2_perf0,0,0,0,0,0,0
