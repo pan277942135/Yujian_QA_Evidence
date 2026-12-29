@@ -1,0 +1,31 @@
+﻿group,id,scene,status,track,reason,actual,evidence,issue,UTC,ever_failed
+首次体验,B01,第一次保存到首页,PASS,CI_APP,NONE,首次从系统相册保存 A，统计 1/1/1，首页黄骨鱼 04:18 可点开。,movies/saveA.mp4 images/Ahome.png images/Adetail.png,,2026-12-29T04:21:37+00:00,False
+首次体验,B02,累积至两条,FAIL,CI_APP,UI,B保存后先闪新卡又落回A，右滑才见B，详情照片、名、时间对应。,movies/saveB.mp4 images/Bstable.png images/Bswipe.png images/Bdetail.png,HD02,2026-12-29T04:26:52+00:00,True
+首次体验,B03,日常浏览,PASS,CI_APP,NONE,右滑从 A 到 B，点开详情后系统返回仍为 B。,movies/browse.mp4 images/Bback.png,,2026-12-29T04:21:37+00:00,False
+首次体验,B04,更多记录,PASS,CI_APP,NONE,保存 D 后 2种3条1天，左夜照右黄鱼，首点长，鳜鱼居中。,images/Dhome.png movies/saveD.mp4,,2026-12-29T04:23:33+00:00,False
+首次体验,B05,快慢操作,PASS,CI_APP,NONE,慢左到D，快左后立刻快右停C，两次连左至B。,movies/free.mp4 images/slow.png images/reverse.png images/pair.png,,2026-12-29T04:25:45+00:00,False
+首次体验,B06,入口与返回,FAIL,CI_APP,UI,B→全部→D详情→两次返回落C，D和A经全部直接返回也落C。,movies/free.mp4 movies/returns.mp4,HD01,2026-12-29T04:25:45+00:00,True
+首次体验,B07,离开重开,PASS,CI_APP,NONE,后台回来保持D，停止重开先有字后有照片，全部读回C/D/B/A。,movies/restart.mp4 images/cold.png images/retD.png movies/control.mp4,,2026-12-29T04:26:52+00:00,False
+首次体验,B08,独立复现,PASS,CI_APP,NONE,从三张旧卡经全部返回丢位置3/3，系统和页内返回均出现。D经后台仍在。横图尾裁2/2。,images/pair.png images/after.png images/fromD.png images/outD.png images/fromA.png images/outA.png images/resume.png,,2026-12-29T04:25:45+00:00,False
+首页复核,H01,同种同日,PASS,CI_APP,NONE,从1/1/1到1/2/1、2/3/1。9条中一条改前一天，首页和日历2/9/2，列表8+1。,images/Ahome.png images/Bhome.png images/Dhome.png images/both.png images/days2.png images/bottomAll.png,,2026-12-29T04:51:07+00:00,False
+首页复核,H02,落位,FAIL,CI_APP,UI,两台第二条均回旧卡，主机第八和第九条也回旧卡。双击五次均只增加一条。,movies/saveB.mp4 movies/lowSave.mp4 images/homeH.png images/homeI.png,HD02,2026-12-29T04:51:07+00:00,True
+首页复核,H03,原照,FAIL,CI_APP,UI,两张横照尾裁，B眼裁。第二次保存第113帧有字无图。未单独测镜像副本。,movies/saveB.mp4 images/Bswipe.png images/Bdetail.png images/Cdetail.png,HD02,2026-12-29T04:51:07+00:00,True
+首页复核,H04,分页,PARTIAL,CI_APP,UI,一条时横滑误进详情。两条边界不循环，多条可跨界，九条首页八个点，列表按天展开可找到九条。,images/lowOne.png images/twoEdge.png images/homeH.png images/homeI.png images/expanded.png images/bottomAll.png,,2026-12-29T04:51:07+00:00,False
+首页复核,H05,版式,PARTIAL,CI_APP,SAMPLE,无/长/重/双值均回读，1.3大字双值及单位同屏。未覆盖超长名称。,images/Dhome.png images/lengthB.png images/weightD.png images/both.png images/doubleBig.png,,2026-12-29T04:51:07+00:00,False
+首页复核,H06,底色,PARTIAL,CI_APP,TIMING,三处参考ROI平均通道差小于4。静置及恢复可见水纹与浮泡，未证实完整气泡周期。,movies/vidle.mp4 movies/resume3.mp4 frames/visual.json,,2026-12-29T04:51:07+00:00,False
+首页复核,H07,玻璃,PARTIAL,CI_APP,UI,信息栏有下缘色带，实拍可见纵向条纹。卡片与文字同向，短高光和双影缺分层对照。,images/Dhome.png images/Chome.png images/hold149.png movies/moves.mp4,,2026-12-29T04:51:07+00:00,False
+首页复核,H08,拖动,FAIL,CI_APP,UI,API30单条卡内横滑三次均误开详情，多条拖住、回弹、逆向和切换可用。,movies/fallback.mp4 movies/lowSecond.mp4 movies/moves.mp4,HD03,2026-12-29T04:51:07+00:00,True
+首页复核,H09,入口,FAIL,CI_APP,UI,初轮三次经全部重置为最新。编辑后保留选中可作对照。统计、头像、左右侧卡和详情目的页正确。,movies/routes.mp4 movies/returns.mp4 images/anchor.png images/sideR.png images/sideL.png,HD01,2026-12-29T04:51:07+00:00,True
+首页复核,H10,快门,PARTIAL,CI_APP,TIMING,双按进一次相机，拒权后仍可选照片。取消与双波曲线未逐毫秒证齐。,movies/compact.mp4 movies/lowSecond.mp4 movies/shutter.mp4,,2026-12-29T04:51:07+00:00,False
+首页复核,H11,恢复,PARTIAL,CI_APP,TIMING,后台返回保留记录，强停后卡框内照片晚到。四个独立照片内容均可解码。未覆盖同ID换图。,movies/restart.mp4 images/cold.png movies/resume3.mp4,,2026-12-29T04:51:07+00:00,False
+首页复核,H12,边界环境,PARTIAL,CI_APP,DEVICE,API36窄屏大字三键可达，API30 Canvas，两机离线游客。缺华为和服务端账号。,movies/compact.mp4 images/doubleBig.png movies/lowSave.mp4,,2026-12-29T04:51:07+00:00,False
+首页复核,H13,性能复测,PARTIAL,CI_APP,TIMING,四轮各30输入。录制开关P95差异未同向。首份空窗警告与未录屏轮次换卡推定单列。,PERF.csv movies/v1.mp4 movies/v2.mp4,,2026-12-29T04:51:07+00:00,False
+首页复核,H14,完整性,PARTIAL,CI_APP,TIMING,60次录制切换有真实轮廓。另有减动30次；未取得历史失效与空路径记录。,frames/v1-track.csv frames/v2-track.csv frames/vreduce-track.csv,,2026-12-29T04:51:07+00:00,False
+HG22,D01,G1–G3,PARTIAL,CI_APP,TIMING,C有先探后亮画面，D局部变化弱。关键时点间缺帧。,movies/v2.mp4 MOTION.csv,,2026-12-29T04:51:07+00:00,False
+HG22,D02,G1,PARTIAL,CI_APP,TIMING,慢拖、短拖与反向均取样，单卡误入详情另记。未证明每个中断后下一绘制帧状态。,movies/moves.mp4 movies/free.mp4,,2026-12-29T04:51:07+00:00,False
+HG22,D03,G4–G6,PARTIAL,CI_APP,TIMING,C腹鳍外可见深色投影和亮星，横卡尾尖在视口之外，立体局部不可全签。,images/release149.png movies/v2.mp4,,2026-12-29T04:51:07+00:00,False
+HG22,D04,K1–K3,FAIL,CI_APP,UI,实测接图回跳，A能进鱼境，换图及所有转场未签。,movies/saveB.mp4 movies/lowSave.mp4 movies/compare.mp4 movies/flip.mp4,HD02,2026-12-29T04:51:07+00:00,True
+HG22,D05,K4,PARTIAL,CI_APP,TIMING,有数据首页可到拍照页，拒绝后相册可用。空首页走直接相册，未签三处波形。,movies/compact.mp4 movies/lowSecond.mp4 movies/open.mp4,,2026-12-29T04:51:07+00:00,False
+HG22,D06,G2 G7,PARTIAL,CI_APP,DEVICE,离线、减动、后台已测。无账号及旧数据故障样本。,movies/vreduce.mp4 movies/resume3.mp4,,2026-12-29T04:51:07+00:00,False
+HG22,D07,G6 G7,PARTIAL,CI_APP,DEVICE,两版本都完成30次连续输入，帧完成长耗时，未见持续增长，真机待测。,PERF.csv movies/vlow.mp4,,2026-12-29T04:51:07+00:00,False
+HG22,D08,G8,PARTIAL,CI_APP,TIMING,保留邻帧与偏差表。原型节奏和云端显示时刻不能等同，华为未测。,MOTION.csv frames/clock.csv,,2026-12-29T04:51:07+00:00,False

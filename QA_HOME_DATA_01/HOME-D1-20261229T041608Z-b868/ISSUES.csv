@@ -1,0 +1,6 @@
+﻿issue,priority,discovery,apk,case,start_state,gesture,expected,observed,repro_attempts,eligible_count,control,pts_before,pts_first,pts_peak,pts_end,evidence,scope,cause_confidence,retest
+HD02,高,独立首轮及复核,3550a874,B02 H02 H03 D04,游客一条,追加不同照片，之后停手,新增记录落稳且照片不断,先新后旧，主机有空色帧,两台二存2/2，主机全部追加3/8,第二条2,第三至第七条停新卡,9.138,9.322,9.572,15.808,movies/saveB.mp4 movies/lowSave.mp4 images/homeH.png images/homeI.png images/list9.png,API36与30,可见回跳，焦点写回机制待证,追加不同照片，之后停手，核对停稳照片和时间
+HD01,中,独立首轮,3550a874,B06 H09,4条停旧卡,点全部后返回,保留出发卡,回最新C,3/3,3,直接进D详情返回D，编辑后G经列表仍在,4.345,10.147,22.771,26.106,movies/returns.mp4 movies/free.mp4 movies/compare.mp4 images/anchor.png,API36,重建时选中态来源待证,点全部后返回，核对停稳照片和时间
+HD03,中,二轮新发现,3550a874,H08 H04,API30一条,在卡内横划350至535ms,停原卡,误开详情,3/3,3,同机两条左、右、边界均未误进,14.298,22.840,43.727,43.727,movies/lowSecond.mp4 movies/fallback.mp4 movies/lowSave.mp4,API30,单条拖动分支提前退出为线索,在卡内横划350至535ms，核对停稳照片和时间
+OBS1,待设计核对,独立首轮,3550a874,H03 H07,两种横向照片,浏览并点详情,主体可辨认,两尾受裁，B眼不见,2/2,两张横图,详情能看到更多原照,NA,NA,NA,NA,images/Bswipe.png images/Bdetail.png images/Chome.png images/Cdetail.png,API36,构图观察，不据此认定数据错误,浏览并点详情，核对停稳照片和时间
+OBS2,待复测,二轮,3550a874,H11,冷启与相机返回,重新曝光,照片同步可见,文字先到，图窗短暂空色,冷启1/1，按场景取样,未统计全部曝光,稳定态有照片,24.066,25.315,25.849,26.744,movies/restart.mp4 movies/narrowNav.mp4 images/bigBack.png,API36,解码或交接时序待证,重新曝光，核对停稳照片和时间
