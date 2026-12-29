@@ -15,3 +15,5 @@
 [T1 R02 结论](T1/R02/REPORT.md) · 实测 0356e36，剩余 1 轮冻结。同门禁含历史累计已达三次，需要联合诊断。T2、T3、T4 仅继续独立范围。
 
 [T1 R02 封轮](https://github.com/pan277942135/Yujian_QA_Evidence/blob/e12975bed98c195bf372b501abed71e7b4e450b5/NIGHT_1229/N1229-43d28a9/T1/R02/REPORT.md) · [T2 R01 初筛](T2/R01/QUICK.md)。本机复用 0356e36，T2 已进入 1/3，余 2 轮。
+
+[T2 首轮初筛归档](https://github.com/pan277942135/Yujian_QA_Evidence/blob/448f291a32cdcb951e3ed79796c0db730a2429e1/NIGHT_1229/N1229-43d28a9/T2/R01/QUICK.md) · [性能阶段](T2/R01/PERFORMANCE.md)。负责人调整为全任务首轮优先，保留 T1 两轮和独立停测，T2、T3 不开第二轮。集中修复由 T4 首轮处理，随后交统一审视。
