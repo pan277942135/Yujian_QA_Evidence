@@ -9,3 +9,5 @@
 - T2、T3、T4 未开轮，分别剩余 3、3、5。
 
 [T1 R01 封轮](https://github.com/pan277942135/Yujian_QA_Evidence/blob/b95fae731dfa5642d6e4ec8f2b104b07f99d92cd/NIGHT_1229/N1229-43d28a9/T1/R01/REPORT.md) · [批修与本地构建](T1/R01/REPAIRS.md) · main 0356e36，状态 f56c0dd。T1 R02 已安装并进入五鱼，剩余新候选 1、3、3、5。R02 实屏验收进行中。
+
+[T1 R02 首批实测](https://github.com/pan277942135/Yujian_QA_Evidence/blob/08704f2e02696e5a42671ace008333fc75bfc134/NIGHT_1229/N1229-43d28a9/T1/R02/INITIAL.md) · [Android CI 成功](https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52583254538) · [控制面成功](https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52583254596)。图 01 分支恢复但净位移不足。继续同包采集。
