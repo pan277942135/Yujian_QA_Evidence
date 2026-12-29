@@ -1,0 +1,15 @@
+{
+  "run_id": "HOME-D1-20261229T041608Z-b868",
+  "app": "3550a8741aec86a067c2a61f9a8d71fbfdd72f36",
+  "run": 52425823187,
+  "report": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/65c1bb99259b7ac739de010da4d57420a2f2ff5c/QA_HOME_DATA_01/HOME-D1-20261229T041608Z-b868/REPORT.md",
+  "pdf": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/65c1bb99259b7ac739de010da4d57420a2f2ff5c/QA_HOME_DATA_01/HOME-D1-20261229T041608Z-b868/REPORT.pdf",
+  "evidence": "https://github.com/pan277942135/Yujian_QA_Evidence/releases/download/qa-home-data-01-home-d1-20261229t041608z-b868/HOME-D1-20261229T041608Z-b868.zip",
+  "issues": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/65c1bb99259b7ac739de010da4d57420a2f2ff5c/QA_HOME_DATA_01/HOME-D1-20261229T041608Z-b868/ISSUES.csv",
+  "results": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/65c1bb99259b7ac739de010da4d57420a2f2ff5c/QA_HOME_DATA_01/HOME-D1-20261229T041608Z-b868/RESULTS.csv",
+  "quick": "https://github.com/pan277942135/Yujian_QA_Evidence/blob/65c1bb99259b7ac739de010da4d57420a2f2ff5c/QA_HOME_DATA_01/HOME-D1-20261229T041608Z-b868/QUICK_20M.md",
+  "status": "已交付，7 组通过、7 组失败、16 组部分完成。HUAWEI_VISUAL_PENDING",
+  "report_commit": "65c1bb99259b7ac739de010da4d57420a2f2ff5c",
+  "zip_bytes": 348417223,
+  "sha256": "7973aa6eb2d6e87249e1e9c94e42afbf68316342732fb7b978d1da21696c37f4"
+}

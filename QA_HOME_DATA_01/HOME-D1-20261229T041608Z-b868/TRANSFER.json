@@ -1,0 +1,44 @@
+{
+  "scope": "仅本批 Release 文件负载，排除接口、仓库文档和网络封装",
+  "events": [
+    {
+      "action": "uploaded",
+      "file": "HOME-D1-20261229T041608Z-b868.zip",
+      "bytes": 348417223,
+      "seconds": 327.7926,
+      "MiB_s": 1.014
+    },
+    {
+      "action": "uploaded",
+      "file": "ZIP.sha256",
+      "bytes": 100,
+      "seconds": 1.2383,
+      "MiB_s": 0.0
+    },
+    {
+      "action": "uploaded",
+      "file": "UPLOAD.sha256",
+      "bytes": 100,
+      "seconds": 1.2146,
+      "MiB_s": 0.0
+    },
+    {
+      "action": "draft_verified",
+      "file": "",
+      "bytes": 348417423,
+      "seconds": 8.8552,
+      "MiB_s": 37.523
+    },
+    {
+      "action": "public_verified",
+      "file": "",
+      "bytes": 348417423,
+      "seconds": 4.4078,
+      "MiB_s": 75.383
+    }
+  ],
+  "client_note": "上传进程累计读取约两倍包长，疑似客户端内部重试一次。仅按成功文件及验证轮次统计，实际网络字节未知。retries 只计发布脚本捕获的失败次数。",
+  "known_bytes": 1045252269,
+  "retries": 0,
+  "sha256": "7973aa6eb2d6e87249e1e9c94e42afbf68316342732fb7b978d1da21696c37f4"
+}
