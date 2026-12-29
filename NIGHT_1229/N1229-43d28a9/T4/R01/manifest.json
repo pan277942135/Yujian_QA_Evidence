@@ -1,0 +1,135 @@
+{
+  "test": {
+    "tests": 1730,
+    "errors": 0,
+    "skipped": 0,
+    "failures": 0
+  },
+  "lint": {
+    "Warning": 104
+  },
+  "packages": {
+    "app-debug.apk": {
+      "bytes": 289224495,
+      "sha256": "24e8c1175515ef068ad6ab88a6a6f96e1e36ee4bd70f24245ea68ca56d02bdfc"
+    },
+    "app-debug-androidTest.apk": {
+      "bytes": 8403889,
+      "sha256": "83882a2d0285a61991a8e42e9d5abd17e74d99e81c07efda5d202a886d658bb7"
+    },
+    "recognition-ui-debug-androidTest.apk": {
+      "bytes": 259954727,
+      "sha256": "181be807e5608a0066d9b37d1ab6573f90081866ebfb8ae1a606484f5246f94c"
+    }
+  },
+  "host": "Local Gradle and carousel regression tests, APK and source manifest.",
+  "plan": "b7c3b7912f8f5bfaff1cb3189a54aec3a4540259c0becefa2e108b2af0c3cc79",
+  "previous_round": {
+    "round": 1,
+    "counts": {
+      "PASS": 314,
+      "FAIL": 0,
+      "BLOCKED": 832,
+      "NOT_RUN": 48
+    },
+    "executed": 314,
+    "total": 1194,
+    "open_ids": [],
+    "open_count": 0,
+    "by_priority": {},
+    "delta": null,
+    "new": [],
+    "closed": [],
+    "reopened": [],
+    "persistent": [],
+    "stagnant_comparisons": 0
+  },
+  "previous_report": "a811c55f94d3eb2cb372cc51ed68a501eeafc079",
+  "source_sha": "9ebb441e8a5cceb600fb78fa76c321fcd6b4377e",
+  "tree": "74a37afa4275651133b37a993db96f16288da681",
+  "state": "cae9c1d985f09c1298540b98563b194d7415fc01",
+  "ci": [
+    {
+      "conclusion": "success",
+      "event": "push",
+      "head_sha": "cae9c1d985f09c1298540b98563b194d7415fc01",
+      "html_url": "https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52634112021",
+      "id": 52634112021,
+      "name": "control-plane-admission",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "event": "push",
+      "head_sha": "cae9c1d985f09c1298540b98563b194d7415fc01",
+      "html_url": "https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52634111941",
+      "id": 52634111941,
+      "name": "Android CI",
+      "status": "completed"
+    }
+  ],
+  "gate": {
+    "task": "YUJIAN_NIGHT_1229_T4",
+    "plan_sha256": "b7c3b7912f8f5bfaff1cb3189a54aec3a4540259c0becefa2e108b2af0c3cc79",
+    "max_rounds": 5,
+    "history": [
+      {
+        "round": 1,
+        "counts": {
+          "PASS": 15,
+          "FAIL": 8,
+          "BLOCKED": 2161,
+          "NOT_RUN": 330
+        },
+        "executed": 23,
+        "total": 2514,
+        "open_ids": [
+          "DIALOG_FOCUS",
+          "SHUTTER_TIMEOUT",
+          "STALL",
+          "TEST_COPY"
+        ],
+        "open_count": 4,
+        "by_priority": {
+          "P1": 2,
+          "P2": 1,
+          "P0": 1
+        },
+        "delta": null,
+        "new": [
+          "DIALOG_FOCUS",
+          "SHUTTER_TIMEOUT",
+          "STALL",
+          "TEST_COPY"
+        ],
+        "closed": [],
+        "reopened": [],
+        "persistent": [],
+        "stagnant_comparisons": 0
+      }
+    ],
+    "decision": "BATCH_FIX_RETEST_ALL",
+    "human_required": false,
+    "remaining": 4,
+    "reasons": []
+  },
+  "captures": 33,
+  "remaining": [
+    1,
+    2,
+    2,
+    4
+  ],
+  "files": {
+    "latency.csv": "703935888df64ec6289723ec468cdb54ab94fb06b220af3755d4281504dcf421",
+    "timing.csv": "11627c96c1ea6083553ecd8a9e477f8307c1af0becb4e03c0a234e4efc278bed",
+    "carousel.csv": "2bf11276d0b33406652b787c7a6833bda36538a9e217d9c3933a317f1f58bbd8",
+    "frames.csv": "28daf79e73840d046e1564ff45acedbe9314e87bf753ed55b3594d65af981204",
+    "evidence-index.csv": "62e1fffc497cfcf438cc2a041ab635019e35497e38f8b2e57b2855041cf75980",
+    "cases.csv": "c3714b9c090b646e3d2a3c1f974e5e36cc390142f6dc67c87ea2652e8330e4f9",
+    "issues.csv": "f30e9f59cf2d29959f967d39e6e916978ac7f1a0577f30c3bac516c35a5ce022",
+    "layers.csv": "0e7379646cb8c796bcccd8c69f7239f7783eb0da11edc7ae96ae2e2e8bc70c23",
+    "REPORT.md": "5fedae16c5c640e8686e116994cf1dd4f7ab0a98377993f785044b2ea8469cf7",
+    "BUILD.md": "8c919ddc8913b6a91f76b21dd3eef84893316348e8428daa6c30edd4ef614c3e"
+  }
+}

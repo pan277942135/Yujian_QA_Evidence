@@ -25,3 +25,5 @@
 [T3 主机阶段回执](https://github.com/pan277942135/Yujian_QA_Evidence/blob/6af267e51ce5862277afbd50c435ca414b360159/NIGHT_1229/N1229-43d28a9/T3/R01/API36.md) · [T3 首轮](T3/R01/REPORT.md)。本地 0356e36，30 个受控组合完成。T3 首轮结束，剩余 2 轮冻结，独立 T4 集中修复。
 
 [T3 首轮封存](https://github.com/pan277942135/Yujian_QA_Evidence/blob/a811c55f94d3eb2cb372cc51ed68a501eeafc079/NIGHT_1229/N1229-43d28a9/T3/R01/REPORT.md) · [T4 集中修复和软件门禁](T4/R01/BUILD.md)。9ebb441，状态 cae9c1d，设备验收中。
+
+[T4 软件门禁](https://github.com/pan277942135/Yujian_QA_Evidence/blob/c26a2c8317f95e8ae3cac99de230cc6d96a3016d/NIGHT_1229/N1229-43d28a9/T4/R01/BUILD.md) · [T4 逐项判定](https://github.com/pan277942135/Yujian_QA_Evidence/blob/ff8ffcdab7cb0156693d8df8784f877369e1e7d6/NIGHT_1229/N1229-43d28a9/T4/R01/cases.csv) · [首轮诊断](T4/R01/REPORT.md)。9ebb441，状态 cae9c1d，两项 CI 通过。1/5，余 4。
