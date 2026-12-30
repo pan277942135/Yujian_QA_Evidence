@@ -1,0 +1,1 @@
+device,run,swipe,intent_to_vsync95,render_wait95,issue95,gpu_tail95,completion_interval_max,record_interval_max,first_record_gap250_frame
