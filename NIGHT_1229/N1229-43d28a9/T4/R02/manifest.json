@@ -1,0 +1,180 @@
+{
+  "test": {
+    "tests": 1730,
+    "errors": 0,
+    "skipped": 0,
+    "failures": 0
+  },
+  "lint": {
+    "Warning": 104
+  },
+  "packages": {
+    "app-debug.apk": {
+      "bytes": 289225140,
+      "sha256": "817ab22c086d17cbda05c565827c275ab9d0aff742106ef6298e293952d4d042"
+    },
+    "app-debug-androidTest.apk": {
+      "bytes": 8404062,
+      "sha256": "23e6a94881f00079a2b1ae29660faf33330e8482ea0e3cb1aa0cca9592778316"
+    },
+    "recognition-ui-debug-androidTest.apk": {
+      "bytes": 259955372,
+      "sha256": "d6a427aaac98dfd64a70a1fec3d156ef85844f56ff31533e21f65f86ef0e0050"
+    }
+  },
+  "host": "Local Gradle and carousel regression tests, APK and source manifest.",
+  "plan": "b7c3b7912f8f5bfaff1cb3189a54aec3a4540259c0becefa2e108b2af0c3cc79",
+  "remaining": [
+    1,
+    2,
+    2,
+    3
+  ],
+  "previous_round": {
+    "round": 1,
+    "counts": {
+      "PASS": 15,
+      "FAIL": 8,
+      "BLOCKED": 2161,
+      "NOT_RUN": 330
+    },
+    "executed": 23,
+    "total": 2514,
+    "open_ids": [
+      "DIALOG_FOCUS",
+      "SHUTTER_TIMEOUT",
+      "STALL",
+      "TEST_COPY"
+    ],
+    "open_count": 4,
+    "by_priority": {
+      "P1": 2,
+      "P2": 1,
+      "P0": 1
+    },
+    "delta": null,
+    "new": [
+      "DIALOG_FOCUS",
+      "SHUTTER_TIMEOUT",
+      "STALL",
+      "TEST_COPY"
+    ],
+    "closed": [],
+    "reopened": [],
+    "persistent": [],
+    "stagnant_comparisons": 0
+  },
+  "previous_report": "f609edea1ccaac09d21bbe416b6803cb9ee6fb04",
+  "source_sha": "a4b5fd491810ea2bc4771a3590077ba7e83eb63c",
+  "tree": "0f7a3b2ea3f2602086ff96dd01060d0597f4dc12",
+  "state": "ae1706532be2ff22412f452f8331bd7502a6e862",
+  "ci": [
+    {
+      "conclusion": "success",
+      "event": "push",
+      "head_sha": "ae1706532be2ff22412f452f8331bd7502a6e862",
+      "html_url": "https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52641228329",
+      "id": 52641228329,
+      "name": "control-plane-admission",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "event": "push",
+      "head_sha": "ae1706532be2ff22412f452f8331bd7502a6e862",
+      "html_url": "https://github.com/pan277942135/Yujian_App_Aistudio/actions/runs/52641228550",
+      "id": 52641228550,
+      "name": "Android CI",
+      "status": "completed"
+    }
+  ],
+  "gate": {
+    "task": "YUJIAN_NIGHT_1229_T4",
+    "plan_sha256": "b7c3b7912f8f5bfaff1cb3189a54aec3a4540259c0becefa2e108b2af0c3cc79",
+    "max_rounds": 5,
+    "history": [
+      {
+        "round": 1,
+        "counts": {
+          "PASS": 15,
+          "FAIL": 8,
+          "BLOCKED": 2161,
+          "NOT_RUN": 330
+        },
+        "executed": 23,
+        "total": 2514,
+        "open_ids": [
+          "DIALOG_FOCUS",
+          "SHUTTER_TIMEOUT",
+          "STALL",
+          "TEST_COPY"
+        ],
+        "open_count": 4,
+        "by_priority": {
+          "P2": 1,
+          "P1": 2,
+          "P0": 1
+        },
+        "delta": null,
+        "new": [
+          "DIALOG_FOCUS",
+          "SHUTTER_TIMEOUT",
+          "STALL",
+          "TEST_COPY"
+        ],
+        "closed": [],
+        "reopened": [],
+        "persistent": [],
+        "stagnant_comparisons": 0
+      },
+      {
+        "round": 2,
+        "counts": {
+          "PASS": 17,
+          "FAIL": 5,
+          "BLOCKED": 2164,
+          "NOT_RUN": 328
+        },
+        "executed": 22,
+        "total": 2514,
+        "open_ids": [
+          "SHUTTER_TIMEOUT",
+          "STALL"
+        ],
+        "open_count": 2,
+        "by_priority": {
+          "P1": 1,
+          "P0": 1
+        },
+        "delta": -2,
+        "new": [],
+        "closed": [
+          "DIALOG_FOCUS",
+          "TEST_COPY"
+        ],
+        "reopened": [],
+        "persistent": [
+          "SHUTTER_TIMEOUT",
+          "STALL"
+        ],
+        "stagnant_comparisons": 1
+      }
+    ],
+    "decision": "BATCH_FIX_RETEST_ALL",
+    "human_required": false,
+    "remaining": 3,
+    "reasons": []
+  },
+  "files": {
+    "latency.csv": "eb63c4eaccf6c760ce65969b887951d2dbbae76b028b691100d5abc5e25b1cc3",
+    "timing.csv": "c830af7940e3648ae6d5ab0870da5964c042f137d1d21b1f2af2771deb20111e",
+    "carousel.csv": "c2864a53404ac7f9b894c5633918be2322813ad555b00904e1c3830bdabb4a60",
+    "frames.csv": "4afb92e85700fda63971bba5f91f3c090a62d6bd9c1d68c256b501d4bc901b95",
+    "evidence-index.csv": "5891a479f4946257c9bde2d847a97a91f05cc1643f2f3a42b5739aaec29ff6c6",
+    "cases.csv": "d8be8237c51e1e154a96de78cd40db56da15dd929159cf42b2cd702b58212b64",
+    "issues.csv": "632cb06be1ff6c97fe691e89cce0a5f988fe3d14357bb2b08e3bf5b127d9d009",
+    "layers.csv": "373aeda6ed658e3460648363708e73a95d54b7509bd0bbceffc663749ca6c141",
+    "REPORT.md": "39b4d3c0548d792bbfb04287894a6a8045a9cc6a63656ec6e52cf40464736a17",
+    "BUILD.md": "aceef1c2662196bfa5620365401ec0f4261fa70361de10896f84fed7ca6effce"
+  }
+}

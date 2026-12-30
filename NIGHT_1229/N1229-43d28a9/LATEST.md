@@ -31,3 +31,5 @@
 [T4 首轮封存](https://github.com/pan277942135/Yujian_QA_Evidence/blob/f609edea1ccaac09d21bbe416b6803cb9ee6fb04/NIGHT_1229/N1229-43d28a9/T4/R01/REPORT.md) · [统一交接](FINAL.md) · [问题台账](ISSUES.csv)。主干 cae9c1d，实测 9ebb441，余 1/2/2/4，暂停待审。
 
 [首轮统一交接快照](https://github.com/pan277942135/Yujian_QA_Evidence/blob/868633f5dce350683fd8f668fd7185eff8dd474c/NIGHT_1229/N1229-43d28a9/FINAL.md)。负责人追加 T4 两轮。第 2 轮 [软件门禁](T4/R02/BUILD.md)，主干 ae17065。
+
+[T4 R02 验收](T4/R02/REPORT.md) · [软件回执](https://github.com/pan277942135/Yujian_QA_Evidence/blob/c847c9bcdd6436e8ff81b0424fbb0440beee8b96/NIGHT_1229/N1229-43d28a9/T4/R02/BUILD.md)。两项 CI 成功，账号两项关闭，翻卡性能封存。
